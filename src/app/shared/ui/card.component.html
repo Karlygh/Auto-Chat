@@ -1,0 +1,9 @@
+<article class="ui-card" [class.ui-card--highlight]="highlight()">
+  @if (icon()) {
+    <span class="ui-card__icon" aria-hidden="true">{{ icon() }}</span>
+  }
+  @if (title()) {
+    <h3 class="ui-card__title">{{ title() }}</h3>
+  }
+  <ng-content />
+</article>

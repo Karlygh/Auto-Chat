@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "wa-nude-app": {
+    "auto-chat": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -46,8 +46,8 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "4kB",
-                  "maximumError": "8kB"
+                  "maximumWarning": "6kB",
+                  "maximumError": "10kB"
                 }
               ],
               "outputHashing": "all"
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "wa-nude-app:build:production"
+              "buildTarget": "auto-chat:build:production"
             },
             "development": {
-              "buildTarget": "wa-nude-app:build:development"
+              "buildTarget": "auto-chat:build:development"
             }
           },
           "defaultConfiguration": "development"

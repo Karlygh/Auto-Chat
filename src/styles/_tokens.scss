@@ -1,52 +1,58 @@
 /* ============================================================
-   NUDÉ · Design Tokens — Estética nude premium con impacto
+   Auto-Chat · Design Tokens — Azul corporativo profesional
    ============================================================ */
 
-/* --- Paleta base (nude elegante) --- */
-$nude-50:  #FBF7F1; // fondo principal: crema / marfil
-$nude-100: #F4ECDF; // fondo secundario: nude cálido
-$nude-200: #E9DCC7; // arena suave
-$nude-300: #D9C6A8; // nude medio
-$nude-400: #C4A982; // nude profundo
+/* --- Base (slate claro) --- */
+$bg-50:  #F8FAFC; // fondo principal
+$bg-100: #F1F5F9; // fondo secundario
+$bg-200: #E2E8F0; // bordes suaves / superficies
+$bg-300: #CBD5E1; // líneas
 
-/* --- Acentos impactantes --- */
-$accent-terracotta: #B4552D; // terracota intenso (CTA)
-$accent-copper:     #B87A4B; // cobre
-$accent-gold:       #C9A227; // dorado sutil
-$accent-forest:     #2F4A3C; // verde oscuro (confianza)
-$accent-petrol:     #1F3A4D; // azul petróleo (apoyo)
+/* --- Marca (azul corporativo) --- */
+$brand-500: #3B82F6;
+$brand-600: #2563EB; // color principal (CTA)
+$brand-700: #1D4ED8;
+$brand-900: #1E3A8A; // azul profundo
+
+/* --- Acentos de apoyo --- */
+$accent-soft:    #93C5FD; // azul claro sobre fondo oscuro
+$accent-success: #15803D; // verde éxito
+$accent-wa:      #075E54; // verde oscuro WhatsApp (mockups)
+$accent-navy:    #0F172A; // navy
 
 /* --- Neutros de texto --- */
-$ink-900: #1C1917; // negro suave / carbón
-$ink-700: #44403C; // marrón carbón medio
-$ink-500: #78716C; // texto secundario
+$ink-900: #0F172A; // slate-900
+$ink-700: #334155; // slate-700
+$ink-500: #64748B; // slate-500
 
 /* --- Tokens CSS (utilizables en cualquier componente) --- */
 :root {
-  --c-bg: #{$nude-50};
-  --c-bg-alt: #{$nude-100};
-  --c-sand: #{$nude-200};
-  --c-line: #{$nude-300};
+  --c-bg: #{$bg-50};
+  --c-bg-alt: #{$bg-100};
+  --c-sand: #{$bg-200};
+  --c-line: #{$bg-300};
   --c-ink: #{$ink-900};
   --c-ink-soft: #{$ink-700};
   --c-muted: #{$ink-500};
-  --c-accent: #{$accent-terracotta};
-  --c-accent-dark: #{darken($accent-terracotta, 8%)};
-  --c-gold: #{$accent-gold};
-  --c-forest: #{$accent-forest};
+  --c-accent: #{$brand-600};
+  --c-accent-dark: #{$brand-700};
+  --c-accent-soft: #{$accent-soft};
+  --c-forest: #{$accent-wa};
+  --c-petrol: #{$brand-900};
 
   /* Tipografía */
-  --f-display: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --f-display: 'Manrope', 'Inter', system-ui, sans-serif;
   --f-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
 
-  /* Radios y sombras suaves */
-  --r-card: 20px;
+  /* Radios y sombras */
+  --r-card: 14px;
+  --r-btn: 10px;
   --r-pill: 999px;
-  --shadow-soft: 0 18px 40px -22px rgba(28, 25, 23, 0.25);
-  --shadow-lift: 0 24px 48px -20px rgba(28, 25, 23, 0.32);
+  --shadow-soft: 0 10px 30px -18px rgba(15, 23, 42, 0.18);
+  --shadow-lift: 0 20px 44px -20px rgba(15, 23, 42, 0.28);
 
   /* Ritmo vertical */
-  --section-pad: clamp(4rem, 8vw, 7rem);
+  --section-pad: clamp(3.5rem, 6.5vw, 5.5rem);
 }
 
 /* --- Mixins reutilizables --- */
@@ -58,14 +64,17 @@ $ink-500: #78716C; // texto secundario
 }
 
 @mixin container {
-  width: min(1160px, 92vw);
+  width: min(1160px, 100% - clamp(2.5rem, 9vw, 4.5rem));
   margin-inline: auto;
 }
 
 @mixin reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(26px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
 
   &.is-visible {
     opacity: 1;

@@ -1,0 +1,13 @@
+<section id="sectores" class="section section--alt">
+  <div class="container">
+    <span class="eyebrow">Para tu negocio</span>
+    <h2 class="section-title">Si vives de citas, esto trabaja para ti.</h2>
+    <div class="grid grid--4">
+      @for (uc of content.useCases; track uc.sector) {
+        <ui-card [icon]="uc.icon" [title]="uc.sector">
+          <p class="muted">{{ uc.benefit }}</p>
+        </ui-card>
+      }
+    </div>
+  </div>
+</section>

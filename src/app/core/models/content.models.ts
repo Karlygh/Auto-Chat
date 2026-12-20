@@ -24,13 +24,28 @@ export interface PlanFeature {
 }
 
 export interface PricingPlan {
-  id: 'basico' | 'profesional' | 'premium';
+  id: 'inicial' | 'suscripcion';
   name: string;
   tagline: string;
+  price: string;
   priceHint: string;
   highlighted: boolean;
   cta: string;
   features: PlanFeature[];
+}
+
+export interface FlowNode {
+  kind: 'client' | 'ai' | 'data' | 'cal' | 'pc';
+  title: string;
+  text: string;
+  icon: string; // path SVG 24x24, vacío para el nodo de chat
+}
+
+export interface FlowExample {
+  id: string;
+  label: string; // "Ejemplo 1"
+  sector: string; // contexto del negocio
+  nodes: FlowNode[];
 }
 
 export interface FaqItem {

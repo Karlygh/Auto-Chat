@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { HeaderComponent } from '@shared/ui/header.component';
 import { HeroComponent } from '@features/landing/sections/hero.component';
-import { ProblemsComponent } from '@features/landing/sections/problems.component';
+import { FlowComponent } from '@features/landing/sections/flow.component';
 import { SolutionComponent } from '@features/landing/sections/solution.component';
 import { HowItWorksComponent } from '@features/landing/sections/how-it-works.component';
 import { DemoComponent } from '@features/landing/sections/demo.component';
@@ -19,7 +19,7 @@ import { FinalCtaComponent } from '@features/landing/sections/final-cta.componen
   imports: [
     HeaderComponent,
     HeroComponent,
-    ProblemsComponent,
+    FlowComponent,
     SolutionComponent,
     HowItWorksComponent,
     DemoComponent,
@@ -30,21 +30,6 @@ import { FinalCtaComponent } from '@features/landing/sections/final-cta.componen
     FaqComponent,
     FinalCtaComponent,
   ],
-  template: `
-    <app-header />
-    <main>
-      <app-hero />
-      <app-problems />
-      <app-solution />
-      <app-how-it-works />
-      <app-demo />
-      <app-benefits />
-      <app-use-cases />
-      <app-pricing />
-      <app-social-proof />
-      <app-faq />
-      <app-final-cta />
-    </main>
-  `,
+  templateUrl: './landing.component.html'
 })
 export class LandingComponent {}

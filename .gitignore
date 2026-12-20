@@ -2,6 +2,7 @@
 node_modules/
 dist/
 out-tsc/
+.angular/
 bazel-out/
 logs/
 *.log

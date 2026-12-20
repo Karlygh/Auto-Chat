@@ -1,0 +1,50 @@
+<section id="ejemplo" class="section flow-section">
+  <div class="container">
+    <span class="eyebrow">Ejemplos reales</span>
+    <h2 class="section-title">Así actúa Auto-Chat cuando tus clientes escriben.</h2>
+    <p class="section-lead">
+      Dos conversaciones simuladas, paso a paso: de la pregunta a tu agenda, sin
+      formularios ni llamadas.
+    </p>
+
+    @for (ex of content.flowExamples; track ex.id; let e = $index) {
+      <div class="flow-block">
+        <div class="flow-block__head reveal" appReveal>
+          <span class="flow-block__tag">{{ ex.label }}</span>
+          <b>{{ ex.sector }}</b>
+        </div>
+
+        <div class="flow">
+          @for (node of ex.nodes; track node.title; let i = $index) {
+            <div
+              class="flow__node reveal"
+              [class.flow__node--chat]="node.kind === 'client'"
+              appReveal
+              [style.--reveal-delay]="i * 90 + 'ms'"
+            >
+              @if (node.kind === 'client') {
+                <div class="flow__bubble">
+                  <p>{{ node.text }}</p>
+                  <small>9:02</small>
+                </div>
+              } @else {
+                <span class="flow__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path [attr.d]="node.icon" /></svg>
+                </span>
+              }
+              <b>{{ node.title }}</b>
+              @if (node.kind !== 'client') {
+                <span>{{ node.text }}</span>
+              }
+            </div>
+          }
+        </div>
+      </div>
+    }
+
+    <p class="flow__note">
+      * Conversaciones simuladas con fines demostrativos: cada negocio configura sus
+      propias respuestas y su tono.
+    </p>
+  </div>
+</section>

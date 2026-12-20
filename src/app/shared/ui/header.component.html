@@ -1,0 +1,20 @@
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="#inicio">
+      <span class="logo__mark" aria-hidden="true">AC</span>
+      <span class="logo__text">{{ marketing.brand }}</span>
+    </a>
+    <nav class="nav" aria-label="Secciones principales">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn btn--whatsapp header__cta" [href]="waLink" rel="noopener"
+       aria-label="Hablar por WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.6.8 1.9.9.3.2.5.2.5.4.1.1.1.6-.1 1.2Z"/>
+      </svg>
+      <span class="header__cta-text">Hablar por WhatsApp</span>
+    </a>
+  </div>
+</header>

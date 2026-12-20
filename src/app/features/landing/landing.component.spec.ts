@@ -10,17 +10,17 @@ describe('LandingComponent', () => {
     fixture.detectChanges();
   });
 
-  it('renders all 12 narrative sections in order', () => {
+  it('renders all 11 narrative sections in order', () => {
     const ids = Array.from(
       fixture.nativeElement.querySelectorAll('main section[id]'),
     ).map((s: Element) => s.id);
 
     expect(ids).toEqual([
       'inicio', // hero
-      'problema',
+      'demo',
+      'ejemplo',
       'solucion',
       'como-funciona',
-      'demo',
       'beneficios',
       'sectores',
       'planes',
@@ -41,9 +41,9 @@ describe('LandingComponent', () => {
     expect(links.length).toBeGreaterThanOrEqual(3);
   });
 
-  it('renders three pricing plans with the featured one marked', () => {
+  it('renders two pricing boxes with the subscription featured', () => {
     const plans = fixture.nativeElement.querySelectorAll('.plan');
-    expect(plans.length).toBe(3);
+    expect(plans.length).toBe(2);
     expect(fixture.nativeElement.querySelectorAll('.plan--featured').length).toBe(1);
   });
 });

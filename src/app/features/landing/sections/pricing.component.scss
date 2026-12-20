@@ -1,0 +1,112 @@
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 1.6rem;
+  margin-top: 2.4rem;
+  align-items: stretch;
+}
+.plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: 18px;
+  padding: 2rem 1.8rem;
+  box-shadow: var(--shadow-soft);
+}
+.plan--featured {
+  border: 2px solid var(--c-accent);
+  box-shadow: var(--shadow-lift);
+}
+.plan__badge {
+  position: absolute;
+  top: -0.85rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--c-accent);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: var(--r-pill);
+  padding: 0.3rem 0.9rem;
+  white-space: nowrap;
+}
+.plan__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+h3 {
+  font-family: var(--f-display);
+  font-size: 1.45rem;
+  margin: 0;
+}
+.plan__tagline {
+  margin: 0.6rem 0 0.4rem;
+  color: var(--c-muted);
+  font-size: 0.95rem;
+}
+.plan__price {
+  margin: 0 0 1.4rem;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 2.4rem;
+  letter-spacing: -0.02em;
+  color: var(--c-ink);
+}
+.plan--featured .plan__price {
+  color: var(--c-accent);
+}
+.plan__price small {
+  font-family: var(--f-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--c-muted);
+}
+.plan__features {
+  list-style: none;
+  margin: 0 0 1.6rem;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+  flex: 1;
+}
+.plan__features li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-size: 0.94rem;
+  color: var(--c-ink-soft);
+}
+.plan__features svg {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  fill: var(--c-accent);
+}
+.plan__cta {
+  width: 100%;
+}
+.setup {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--c-muted);
+  font-size: 0.92rem;
+}
+@media (max-width: 480px) {
+  .plan {
+    padding: 1.6rem 1.3rem;
+  }
+  .plan__badge {
+    white-space: normal;
+    width: max-content;
+    max-width: 90%;
+  }
+}

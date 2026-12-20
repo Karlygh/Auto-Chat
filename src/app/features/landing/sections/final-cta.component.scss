@@ -1,0 +1,56 @@
+.final {
+  background: linear-gradient(135deg, var(--c-accent) 0%, var(--c-petrol) 100%);
+  color: #fff;
+  text-align: center;
+}
+.final h2 {
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  max-width: 24ch;
+  margin-inline: auto;
+}
+.final p {
+  opacity: 0.92;
+}
+.final__ctas {
+  display: flex;
+  gap: 0.9rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.6rem;
+}
+.btn--ghost-light {
+  border-color: rgba(255, 255, 255, 0.8);
+  color: #fff;
+}
+.btn--ghost-light:hover {
+  background: #fff;
+  color: var(--c-accent);
+}
+.final .btn--light {
+  color: #10265c;
+}
+.final__note {
+  margin-top: 1.4rem;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+.footer {
+  background: var(--c-ink);
+  color: color-mix(in srgb, var(--c-bg) 75%, transparent);
+  font-size: 0.85rem;
+}
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 1.4rem;
+}
+nav {
+  display: flex;
+  gap: 1.2rem;
+}
+a {
+  color: inherit;
+}

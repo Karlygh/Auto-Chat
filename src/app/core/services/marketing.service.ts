@@ -3,7 +3,7 @@ import { Injectable, signal } from '@angular/core';
 /** Punto único de verdad del mensaje comercial y enlaces de conversión. */
 @Injectable({ providedIn: 'root' })
 export class MarketingService {
-  readonly brand = 'NUDÉ Asistentes';
+  readonly brand = 'Auto-Chat';
   readonly promise =
     'Tu WhatsApp responde, agenda y vende por ti, incluso cuando no estás delante.';
   readonly whatsappNumber = '+34600000000';

@@ -1,0 +1,321 @@
+:host {
+  display: block;
+}
+.hero {
+  position: relative;
+  background:
+    radial-gradient(48rem 24rem at 88% -12%, rgba(37, 99, 235, 0.16), transparent 65%),
+    radial-gradient(40rem 20rem at -10% 35%, rgba(14, 165, 233, 0.1), transparent 60%),
+    linear-gradient(180deg, #fff 0%, var(--c-bg) 55%, var(--c-bg-alt) 100%);
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(37, 99, 235, 0.08) 1px, transparent 1.4px);
+  background-size: 24px 24px;
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), transparent 85%);
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.9), transparent 85%);
+  pointer-events: none;
+}
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+h1 {
+  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+}
+.hero__subtitle {
+  font-size: 1.1rem;
+  color: var(--c-ink-soft);
+  max-width: 52ch;
+}
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 1.6rem;
+}
+.hero__trust {
+  margin-top: 1.4rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--c-muted);
+}
+
+/* --- Móvil WhatsApp --- */
+.hero__visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding-block: 1rem;
+}
+.hero__visual::before {
+  content: '';
+  position: absolute;
+  left: 12%;
+  top: 6%;
+  width: 76%;
+  height: 72%;
+  background: radial-gradient(closest-side, rgba(37, 99, 235, 0.3), transparent 72%);
+  filter: blur(18px);
+}
+.wa-phone {
+  position: relative;
+  width: min(300px, 78vw);
+  background: #fff;
+  border: 9px solid #0b1220;
+  border-radius: 38px;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 10px rgba(37, 99, 235, 0.07),
+    0 44px 90px -42px rgba(37, 99, 235, 0.55),
+    0 0 0 1px rgba(15, 23, 42, 0.12);
+}
+.wa-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #075e54;
+  color: #fff;
+  padding: 0.7rem 0.85rem;
+}
+.wa-head__avatar {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #25d366, #128c7e);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.wa-head__meta {
+  display: grid;
+  line-height: 1.2;
+  flex: 1;
+  min-width: 0;
+}
+.wa-head__meta b {
+  font-size: 0.82rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wa-head__meta small {
+  font-size: 0.68rem;
+  opacity: 0.8;
+}
+.wa-head__dots {
+  display: flex;
+  gap: 3px;
+}
+.wa-head__dots i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+}
+.wa-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 300px;
+  padding: 0.9rem 0.75rem;
+  background: #efeae2;
+  background-image: radial-gradient(rgba(11, 18, 32, 0.05) 1px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+.wa-day {
+  align-self: center;
+  background: #fff;
+  color: #54656f;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-radius: 8px;
+  padding: 0.2rem 0.6rem;
+  box-shadow: 0 1px 1px rgba(11, 18, 32, 0.12);
+}
+.wa-msg {
+  max-width: 84%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.45rem 0.6rem 0.9rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #111b21;
+  box-shadow: 0 1px 1px rgba(11, 18, 32, 0.14);
+  opacity: 0;
+  animation: wa-in 9s ease infinite;
+  animation-delay: var(--d);
+}
+.wa-msg em {
+  position: absolute;
+  right: 7px;
+  bottom: 4px;
+  font-style: normal;
+  font-size: 0.6rem;
+  color: #667781;
+}
+.wa-msg {
+  position: relative;
+}
+.wa-msg--out {
+  align-self: flex-end;
+  background: #d9fdd3;
+}
+.wa-check {
+  color: #53bdeb;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+}
+.wa-typing {
+  align-self: flex-start;
+  display: flex;
+  gap: 4px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.65rem 0.7rem;
+  box-shadow: 0 1px 1px rgba(11, 18, 32, 0.14);
+  opacity: 0;
+  animation: wa-in 9s ease infinite;
+  animation-delay: var(--d);
+}
+.wa-typing i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9aa8b1;
+  animation: wa-dot 1s ease infinite;
+}
+.wa-typing i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.wa-typing i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.wa-foot {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f0f2f5;
+  padding: 0.5rem 0.55rem;
+}
+.wa-foot__field {
+  flex: 1;
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.78rem;
+  color: #667781;
+}
+.wa-foot__mic {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #25d366;
+}
+.wa-foot__mic svg {
+  width: 18px;
+  height: 18px;
+  fill: #fff;
+}
+
+/* --- Tarjeta de sincronización --- */
+.wa-sync {
+  position: absolute;
+  z-index: 1;
+  right: max(0px, calc(50% - 260px));
+  bottom: -4%;
+  width: 230px;
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: 14px;
+  padding: 0.85rem 0.9rem;
+  box-shadow: var(--shadow-lift);
+  animation: wa-float 6s ease-in-out infinite;
+}
+.wa-sync__title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--c-petrol);
+}
+.wa-sync__event {
+  margin-top: 0.45rem;
+  background: color-mix(in srgb, var(--c-accent) 10%, white);
+  border-left: 3px solid var(--c-accent);
+  border-radius: 6px;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+.wa-sync__note {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.66rem;
+  color: var(--c-muted);
+}
+.wa-sync__note::before {
+  content: '↻ ';
+  color: var(--c-accent);
+}
+
+@keyframes wa-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  5%,
+  86% {
+    opacity: 1;
+    transform: none;
+  }
+  94%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes wa-dot {
+  50% {
+    transform: translateY(-3px);
+    opacity: 0.6;
+  }
+}
+@keyframes wa-float {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+  .hero__visual {
+    padding-bottom: 4.5rem;
+  }
+  .wa-sync {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 0;
+    animation: none;
+  }
+}
+@media (max-width: 420px) {
+  .wa-phone {
+    width: 100%;
+  }
+  .wa-sync {
+    width: min(260px, 92%);
+  }
+}

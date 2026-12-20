@@ -1,8 +1,15 @@
 @use 'tokens' as *;
 
 /* ============ Base ============ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -11,6 +18,7 @@ body {
   color: var(--c-ink);
   background: var(--c-bg);
   line-height: 1.6;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -18,8 +26,9 @@ h1,
 h2,
 h3 {
   font-family: var(--f-display);
-  line-height: 1.12;
-  letter-spacing: -0.01em;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   margin: 0 0 0.6em;
 }
 
@@ -36,6 +45,10 @@ img {
   display: block;
 }
 
+svg {
+  max-width: 100%;
+}
+
 /* ============ Utilidades ============ */
 .container {
   @include container;
@@ -45,17 +58,21 @@ img {
   padding-block: var(--section-pad);
 }
 
+section[id] {
+  scroll-margin-top: 76px;
+}
+
 .section--alt {
   background: var(--c-bg-alt);
 }
 
 .section--ink {
-  background: var(--c-ink);
-  color: $nude-50;
+  background: linear-gradient(160deg, #0F172A 0%, #132444 100%);
+  color: $bg-50;
 
   h2,
   h3 {
-    color: $nude-50;
+    color: $bg-50;
   }
 }
 
@@ -111,7 +128,7 @@ img {
   font-weight: 600;
   font-size: 1rem;
   padding: 0.95rem 1.7rem;
-  border-radius: var(--r-pill);
+  border-radius: var(--r-btn);
   border: 1.5px solid transparent;
   cursor: pointer;
   text-decoration: none;
@@ -141,16 +158,57 @@ img {
 
   &:hover {
     background: var(--c-ink);
-    color: $nude-50;
+    color: $bg-50;
   }
 }
 
+.btn--sm {
+  padding: 0.6rem 1.1rem;
+  font-size: 0.88rem;
+}
+
 .btn--light {
-  background: $nude-50;
-  color: var(--c-ink);
+  background: #fff;
+  color: #10265c;
+  font-weight: 700;
+  box-shadow: 0 12px 28px -16px rgba(11, 27, 51, 0.6);
 
   &:hover {
-    background: #fff;
+    background: $bg-50;
     transform: translateY(-2px);
+  }
+}
+
+.btn--whatsapp {
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 10px 24px -14px rgba(37, 211, 102, 0.9);
+
+  &:hover {
+    background: #1ebe5b;
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-2px);
+  }
+
+  svg {
+    width: 1.1em;
+    height: 1.1em;
+    fill: currentColor;
+  }
+}
+
+/* ============ Móvil: ritmo y objetivos táctiles ============ */
+@media (max-width: 480px) {
+  .grid {
+    gap: 1rem;
+  }
+
+  .hero__ctas,
+  .controls,
+  .final__ctas {
+    .btn {
+      flex: 1 1 100%;
+      min-height: 48px;
+    }
   }
 }

@@ -1,0 +1,36 @@
+<section id="confianza" class="section section--alt">
+  <div class="container">
+    <span class="eyebrow">Confianza</span>
+    <h2 class="section-title">Resultados que un negocio puede notar desde la primera semana.</h2>
+
+    <div class="stats reveal" appReveal>
+      @for (s of content.stats; track s.label) {
+        <div class="stat">
+          <b>{{ s.value }}</b>
+          <span>{{ s.label }}</span>
+        </div>
+      }
+    </div>
+    <p class="fineprint">*Datos orientativos de escenarios de demostración; se actualizarán con clientes reales.</p>
+
+    <div class="grid grid--3 quotes">
+      @for (t of content.testimonials; track t.author) {
+        <ui-card icon="“">
+          <blockquote>{{ t.quote }}</blockquote>
+          <footer><b>{{ t.author }}</b> · {{ t.business }}</footer>
+        </ui-card>
+      }
+    </div>
+
+    <div class="logos" aria-label="Sector habituales del servicio">
+      <span>Clínicas</span><span>Estética</span><span>Asesorías</span>
+      <span>Gimnasios</span><span>Talleres</span><span>Despachos</span>
+    </div>
+
+    <ul class="trust">
+      <li>Privacidad y datos mínimos, alojados de forma segura.</li>
+      <li>Soporte humano durante toda la suscripción.</li>
+      <li>El negocio aprueba, corrige y mantiene siempre el control.</li>
+    </ul>
+  </div>
+</section>

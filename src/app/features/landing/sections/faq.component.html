@@ -1,0 +1,18 @@
+<section id="faq" class="section">
+  <div class="container container--narrow">
+    <span class="eyebrow">Preguntas frecuentes</span>
+    <h2 class="section-title">Dudas normales de dueño de negocio. Respuestas claras.</h2>
+
+    <div class="faqs">
+      @for (item of content.faqs; track item.question) {
+        <details class="faq" [open]="isOpen(item)">
+          <summary (click)="toggle(item, $event)">
+            {{ item.question }}
+            <span class="faq__icon" aria-hidden="true">{{ isOpen(item) ? '−' : '+' }}</span>
+          </summary>
+          <p>{{ item.answer }}</p>
+        </details>
+      }
+    </div>
+  </div>
+</section>

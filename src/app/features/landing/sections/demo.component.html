@@ -1,0 +1,73 @@
+<section id="demo" class="section">
+  <div class="container">
+    <span class="eyebrow">Demo en vivo</span>
+    <h2 class="section-title">
+      El cliente agenda desde WhatsApp y tú lo ves al instante en tu ordenador.
+    </h2>
+
+    <div class="stage">
+      <!-- Móvil -->
+      <div class="device device--phone" role="img"
+           [attr.aria-label]="'Conversación de WhatsApp de ejemplo con ' + assistant.messages().length + ' mensajes'">
+        <div class="phone__header">
+          <span class="dot"></span> Clínica Ejemplo · WhatsApp Business
+        </div>
+        <div class="thread">
+          @for (msg of assistant.messages(); track msg.id) {
+            <p class="bubble" [class.bubble--out]="msg.from === 'assistant'">
+              {{ msg.text }} <small>{{ msg.time }}</small>
+            </p>
+          } @empty {
+            <p class="hint">Pulsa “Reproducir demo” para ver la conversación real.</p>
+          }
+        </div>
+      </div>
+
+      <!-- Flecha sincronización -->
+      <div class="sync" aria-hidden="true">
+        <span class="sync__arrow">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 11h12.2l-3.6-3.6L14 6l6 6-6 6-1.4-1.4 3.6-3.6H4v-2Z" />
+          </svg>
+        </span>
+        <span class="sync__label">Google Calendar<br />en tiempo real</span>
+      </div>
+
+      <!-- Portátil -->
+      <div class="device device--laptop" role="img"
+           aria-label="Agenda del negocio en Google Calendar reflejando las citas creadas por WhatsApp">
+        <div class="screen">
+          <div class="screen__bar">Agenda del negocio · PC</div>
+          @for (ev of assistant.events(); track ev.id) {
+            <div class="event">
+              <b>{{ ev.start }}–{{ ev.end }}</b> · {{ ev.title }}
+              <span>{{ ev.client }} · {{ ev.day }}</span>
+            </div>
+          } @empty {
+            <div class="event event--ghost">Sin citas nuevas todavía…</div>
+          }
+          @if (assistant.events().length) {
+            <p class="event event--ok">✅ {{ assistant.events().length }} citas creadas sin trabajo manual</p>
+          }
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn--primary" type="button" (click)="play()"
+              [disabled]="assistant.running()">
+        {{ assistant.running() ? 'Demo en curso…' : '▶ Reproducir demo' }}
+      </button>
+      <button class="btn btn--ghost btn--sm" type="button" (click)="showAll()">
+        Ver resultado final
+      </button>
+    </div>
+
+    <p class="control-note reveal" appReveal>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 13.6-3-3 1.4-1.4 1.6 1.6 4-4 1.4 1.4-5.4 5.4Z" />
+      </svg>
+      {{ content.controlNote }}
+    </p>
+  </div>
+</section>

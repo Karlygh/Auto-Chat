@@ -1,0 +1,28 @@
+<section id="como-funciona" class="section section--alt">
+  <div class="container">
+    <span class="eyebrow">Cómo funciona</span>
+    <h2 class="section-title">Del “hola” de un cliente a tu agenda. Sin tocar nada.</h2>
+
+    <div class="video-slot reveal" appReveal>
+      <span class="video-slot__play" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+      </span>
+      <div class="video-slot__copy">
+        <b>Vídeo explicativo</b>
+        <span>Próximamente: así trabaja Auto-Chat por tu negocio, paso a paso.</span>
+      </div>
+    </div>
+
+    <div class="pillars">
+      @for (p of pillars; track p.title; let i = $index) {
+        <div class="pillar reveal" appReveal [style.--reveal-delay]="i * 90 + 'ms'">
+          <span class="pillar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path [attr.d]="p.icon" /></svg>
+          </span>
+          <b>{{ p.title }}</b>
+          <span>{{ p.text }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

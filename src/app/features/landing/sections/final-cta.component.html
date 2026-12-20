@@ -1,0 +1,26 @@
+<section id="demo-final" class="section final">
+  <div class="container final__inner">
+    <h2>{{ content.finalCta.title }}</h2>
+    <p>{{ content.finalCta.text }}</p>
+    <div class="final__ctas">
+      <a class="btn btn--light" [href]="waLink" (click)="requestDemo()">
+        {{ content.finalCta.primary }}
+      </a>
+      <a class="btn btn--ghost btn--ghost-light" [href]="waLink" rel="noopener">
+        {{ content.finalCta.secondary }}
+      </a>
+    </div>
+    <p class="final__note">Auditoría gratuita de tu WhatsApp · Sin compromiso</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© {{ year }} {{ marketing.brand }} — Tu WhatsApp atiende, agenda y vende por ti.</span>
+    <nav>
+      <a href="#planes">Planes</a>
+      <a href="#faq">FAQ</a>
+      <a [href]="waLink">Contacto</a>
+    </nav>
+  </div>
+</footer>

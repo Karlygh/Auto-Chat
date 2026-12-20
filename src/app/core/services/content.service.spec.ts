@@ -24,10 +24,13 @@ describe('ContentService (copy comercial)', () => {
     expect(content.steps.map((s) => s.order)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 
-  it('offers exactly three pricing plans with one highlighted', () => {
-    expect(content.plans.length).toBe(3);
+  it('offers two pricing boxes (initial payment + subscription) with one highlighted', () => {
+    expect(content.plans.length).toBe(2);
     expect(content.plans.filter((p) => p.highlighted).length).toBe(1);
-    expect(content.plans.map((p) => p.id)).toEqual(['basico', 'profesional', 'premium']);
+    expect(content.plans.map((p) => p.id)).toEqual(['inicial', 'suscripcion']);
+    for (const plan of content.plans) {
+      expect(plan.features.length).toBe(5);
+    }
   });
 
   it('includes Google Calendar + PC visibility in features', () => {

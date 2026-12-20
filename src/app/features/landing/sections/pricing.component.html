@@ -1,0 +1,53 @@
+<section id="planes" class="section">
+  <div class="container">
+    <span class="eyebrow">Precios claros</span>
+    <h2 class="section-title">Dos conceptos, sin letra pequeña.</h2>
+    <p class="section-lead">
+      Un pago único para dejarlo todo funcionando y una cuota mensual por tener tu
+      asistente activo en WhatsApp.
+    </p>
+
+    <div class="plans">
+      @for (plan of content.plans; track plan.id; let i = $index) {
+        <article
+          class="plan reveal"
+          [class.plan--featured]="plan.highlighted"
+          appReveal
+          [style.--reveal-delay]="i * 100 + 'ms'"
+        >
+          @if (plan.highlighted) {
+            <span class="plan__badge">Lo que mantiene todo activo</span>
+          }
+          <header class="plan__head">
+            <h3>{{ plan.name }}</h3>
+          </header>
+          <p class="plan__tagline">{{ plan.tagline }}</p>
+          <p class="plan__price">
+            {{ plan.price }} <small>{{ plan.priceHint }}</small>
+          </p>
+          <ul class="plan__features">
+            @for (f of plan.features; track f.label) {
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2Z" />
+                </svg>
+                {{ f.label }}
+              </li>
+            }
+          </ul>
+          <a
+            class="btn plan__cta"
+            [class.btn--whatsapp]="plan.highlighted"
+            [class.btn--ghost]="!plan.highlighted"
+            [href]="waLink(plan.name)"
+            (click)="marketing.requestDemo('plan:' + plan.id)"
+          >
+            {{ plan.cta }}
+          </a>
+        </article>
+      }
+    </div>
+
+    <p class="setup">{{ content.setupNote }}</p>
+  </div>
+</section>

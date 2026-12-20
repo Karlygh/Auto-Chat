@@ -1,73 +1,33 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ContentService } from '@core/services/content.service';
+import { RevealDirective } from '@shared/ui/reveal.directive';
 
-/** Sección 4 · Cómo funciona, en 6 pasos muy simples. */
+/** Sección 4 · Cómo funciona: vídeo (próximamente) + tres pilares visuales. */
 @Component({
   selector: 'app-how-it-works',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `
-    <section id="como-funciona" class="section section--alt">
-      <div class="container">
-        <span class="eyebrow">Cómo funciona</span>
-        <h2 class="section-title">Del “hola” de un cliente a tu agenda. Sin tocar nada.</h2>
-        <ol class="steps">
-          @for (step of content.steps; track step.order) {
-            <li class="step reveal appReveal">
-              <span class="step__num">{{ step.order }}</span>
-              <div>
-                <h3>{{ step.title }}</h3>
-                <p>{{ step.description }}</p>
-              </div>
-            </li>
-          }
-        </ol>
-      </div>
-    </section>
-  `,
-  styles: [
-    `
-      .steps {
-        list-style: none;
-        margin: 2rem 0 0;
-        padding: 0;
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-        gap: 1.2rem;
-        counter-reset: step;
-      }
-      .step {
-        display: flex;
-        gap: 1rem;
-        background: #fff;
-        border: 1px solid var(--c-line);
-        border-radius: var(--r-card);
-        padding: 1.3rem;
-        box-shadow: var(--shadow-soft);
-      }
-      .step__num {
-        flex: 0 0 auto;
-        width: 2.4rem;
-        height: 2.4rem;
-        border-radius: 50%;
-        background: var(--c-ink);
-        color: var(--c-bg);
-        display: grid;
-        place-items: center;
-        font-family: var(--f-display);
-        font-weight: 700;
-      }
-      h3 {
-        font-size: 1.05rem;
-        margin-bottom: 0.3rem;
-      }
-      p {
-        margin: 0;
-        color: var(--c-muted);
-        font-size: 0.95rem;
-      }
-    `,
-  ],
+  imports: [RevealDirective],
+  templateUrl: './how-it-works.component.html',
+  styleUrl: './how-it-works.component.scss',
 })
 export class HowItWorksComponent {
   readonly content = inject(ContentService);
+
+  readonly pillars = [
+    {
+      title: 'Escucha',
+      text: 'Cada mensaje de WhatsApp entra en tu asistente, a cualquier hora.',
+      icon: 'M12 3C7 3 3 6.6 3 11c0 2.2 1 4.2 2.7 5.6L5 21l4.3-1.6c.9.2 1.8.4 2.7.4 5 0 9-3.6 9-8s-4-8.8-9-8.8Z',
+    },
+    {
+      title: 'Entiende y responde',
+      text: 'Detecta la intención y contesta con la información real de tu negocio.',
+      icon: 'M13 2 3 14h7l-1 8 10-12h-7l1-8Z',
+    },
+    {
+      title: 'Agenda y sincroniza',
+      text: 'Crea la cita en Google Calendar y la ves al instante en tu PC.',
+      icon: 'M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z',
+    },
+  ];
 }

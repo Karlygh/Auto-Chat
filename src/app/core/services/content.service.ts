@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import {
   FaqItem,
+  FlowExample,
   PricingPlan,
   Step,
   Testimonial,
@@ -51,15 +52,47 @@ export class ContentService {
     { order: 6, title: 'Tú lo ves desde tu ordenador', description: 'Sin hacer nada manual. Tú sigues teniendo el control total.' },
   ];
 
-  readonly benefits: { title: string; text: string }[] = [
-    { title: 'Responde en segundos', text: 'Cada mensaje recibe atención inmediata, de día y de noche.' },
-    { title: 'Atiende fuera de horario', text: 'Tu negocio sigue captando clientes cuando has cerrado la persiana.' },
-    { title: 'Ahorra horas cada semana', text: 'Menos mensajes repetitivos, más tiempo para lo importante.' },
-    { title: 'Agenda sin esfuerzo', text: 'Las citas entran solas en tu calendario, ordenadas y confirmadas.' },
-    { title: 'Menos ausencias', text: 'Recordatorios automáticos que reducen los “se me olvidó”. ' },
-    { title: 'Imagen profesional', text: 'Coherente con tu marca, en cada conversación.' },
-    { title: 'Más mensajes convertidos', text: 'Quien pregunta hoy puede reservar hoy, no mañana.' },
-    { title: 'Agenda organizada', text: 'Visibilidad total desde tu ordenador, sin doble trabajo.' },
+  readonly benefits: { title: string; text: string; detail: string }[] = [
+    {
+      title: 'Responde en segundos',
+      text: 'Cada mensaje recibe atención inmediata, de día y de noche.',
+      detail: 'El asistente contesta al momento con la información real de tu negocio: servicios, precios, horarios y ubicación.',
+    },
+    {
+      title: 'Atiende fuera de horario',
+      text: 'Tu negocio sigue captando clientes cuando has cerrado la persiana.',
+      detail: 'Los mensajes de madrugada o en festivo quedan respondidos y listos para convertirse en cita al abrir.',
+    },
+    {
+      title: 'Ahorra horas cada semana',
+      text: 'Menos mensajes repetitivos, más tiempo para lo importante.',
+      detail: 'El asistente asume las conversaciones rutinarias: tú solo intervienes cuando hace falta una persona.',
+    },
+    {
+      title: 'Agenda sin esfuerzo',
+      text: 'Las citas entran solas en tu calendario, ordenadas y confirmadas.',
+      detail: 'Consulta tu disponibilidad real y crea la cita en Google Calendar sin riesgo de dobles reservas.',
+    },
+    {
+      title: 'Menos ausencias',
+      text: 'Recordatorios automáticos que reducen los “se me olvidó”. ',
+      detail: 'Confirmación al agendar y recordatorio automático por WhatsApp antes de cada cita.',
+    },
+    {
+      title: 'Imagen profesional',
+      text: 'Coherente con tu marca, en cada conversación.',
+      detail: 'Un tono cuidado y consistente en cada mensaje, sin errores, prisas ni respuestas copiadas.',
+    },
+    {
+      title: 'Más mensajes convertidos',
+      text: 'Quien pregunta hoy puede reservar hoy, no mañana.',
+      detail: 'Cada consulta recibe una propuesta de cita en el momento: menos clientes que se enfrían esperando.',
+    },
+    {
+      title: 'Agenda organizada',
+      text: 'Visibilidad total desde tu ordenador, sin doble trabajo.',
+      detail: 'Todo lo hablado por WhatsApp queda reflejado en el calendario de tu PC, ordenado y al día.',
+    },
   ];
 
   readonly features: string[] = [
@@ -79,63 +112,128 @@ export class ContentService {
   ];
 
   readonly useCases: UseCase[] = [
-    { sector: 'Clínicas dentales', icon: '🦷', benefit: 'Agendan citas y recuerdan consultas sin llamadas.' },
-    { sector: 'Estética y peluquería', icon: '💇‍♀️', benefit: 'Responden dudas de tratamientos y reservan sesión.' },
-    { sector: 'Fisioterapia y psicología', icon: '🧘', benefit: 'Gestionan sesiones con discreción y puntualidad.' },
-    { sector: 'Asesorías y abogados', icon: '📁', benefit: 'Filtran consultas y agendan reuniones con datos previos.' },
-    { sector: 'Gimnasios y nutrición', icon: '💪', benefit: 'Organizan clases de prueba y horarios sin llamadas.' },
-    { sector: 'Talleres y veterinarias', icon: '🔧', benefit: 'Reciben solicitudes y colocan citas en la agenda del PC.' },
-    { sector: 'Academias y consultores', icon: '🎓', benefit: 'Convierten interesados en matrículas el mismo día.' },
-    { sector: 'Cualquier negocio con cita previa', icon: '📅', benefit: 'Atiende mejor sin contratar más personal.' },
+    { sector: 'Clínicas dentales', icon: 'CD', benefit: 'Agendan citas y recuerdan consultas sin llamadas.' },
+    { sector: 'Estética y peluquería', icon: 'EP', benefit: 'Responden dudas de tratamientos y reservan sesión.' },
+    { sector: 'Fisioterapia y psicología', icon: 'FP', benefit: 'Gestionan sesiones con discreción y puntualidad.' },
+    { sector: 'Asesorías y abogados', icon: 'AL', benefit: 'Filtran consultas y agendan reuniones con datos previos.' },
+    { sector: 'Gimnasios y nutrición', icon: 'GN', benefit: 'Organizan clases de prueba y horarios sin llamadas.' },
+    { sector: 'Talleres y veterinarias', icon: 'TV', benefit: 'Reciben solicitudes y colocan citas en la agenda del PC.' },
+    { sector: 'Academias y consultores', icon: 'AC', benefit: 'Convierten interesados en matrículas el mismo día.' },
+    { sector: 'Cualquier negocio con cita previa', icon: 'CN', benefit: 'Atiende mejor sin contratar más personal.' },
   ];
+
+  /** Flujos visuales: ejemplos simulados de cómo actúa la IA (cita y consulta). */
+  readonly flowExamples: FlowExample[] = [
+    {
+      id: 'dental',
+      label: 'Ejemplo 1',
+      sector: 'Clínica dental · Reserva de cita',
+      nodes: [
+        {
+          kind: 'client',
+          title: 'Cliente · WhatsApp',
+          text: '«Hola, ¿tenéis hueco el martes por la mañana?»',
+          icon: '',
+        },
+        {
+          kind: 'ai',
+          title: 'Auto-Chat responde en 3 segundos',
+          text: 'Con los horarios y servicios reales de tu clínica.',
+          icon: 'M13 2 3 14h7l-1 8 10-12h-7l1-8Z',
+        },
+        {
+          kind: 'data',
+          title: 'Pide nombre y teléfono',
+          text: 'En la propia conversación, sin formularios.',
+          icon: 'M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5Z',
+        },
+        {
+          kind: 'cal',
+          title: 'Reserva el martes 10:30',
+          text: 'Solo huecos libres: nunca doble cita.',
+          icon: 'M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z',
+        },
+        {
+          kind: 'pc',
+          title: 'Lo ves en tu Google Calendar',
+          text: 'Sincronizado al instante en tu ordenador.',
+          icon: 'M3 4h18v12H3V4Zm2 2v8h14V6H5Zm4 12h6v2H9v-2Z',
+        },
+      ],
+    },
+    {
+      id: 'cocina',
+      label: 'Ejemplo 2',
+      sector: 'Restaurante · Consulta de horario',
+      nodes: [
+        {
+          kind: 'client',
+          title: 'Cliente · WhatsApp',
+          text: '«¿A qué hora cierra la cocina hoy?»',
+          icon: '',
+        },
+        {
+          kind: 'ai',
+          title: 'Auto-Chat responde al instante',
+          text: '«Hoy la cocina cierra a las 23:00. ¿Te reservo mesa?»',
+          icon: 'M13 2 3 14h7l-1 8 10-12h-7l1-8Z',
+        },
+        {
+          kind: 'data',
+          title: 'Pide nombre y comensales',
+          text: 'Convierte la duda en una reserva en el mismo chat.',
+          icon: 'M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5Z',
+        },
+        {
+          kind: 'cal',
+          title: 'Reserva mesa a las 22:00',
+          text: 'Con tu disponibilidad real de mesas y turnos.',
+          icon: 'M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z',
+        },
+        {
+          kind: 'pc',
+          title: 'Lo ves en tu Google Calendar',
+          text: 'La reserva entra sola en la agenda del negocio.',
+          icon: 'M3 4h18v12H3V4Zm2 2v8h14V6H5Zm4 12h6v2H9v-2Z',
+        },
+      ],
+    },
+  ];
+
+  readonly controlNote =
+    'Tú tienes el control: el responsable puede interrumpir al asistente cuando quiera y escribir él mismo al cliente.';
 
   readonly plans: PricingPlan[] = [
     {
-      id: 'basico',
-      name: 'Básico',
-      tagline: 'Para negocios que empiezan',
-      priceHint: 'cuota mensual',
+      id: 'inicial',
+      name: 'Pago inicial',
+      tagline: 'Implementación acompañada de tu asistente',
+      price: '139 €',
+      priceHint: 'pago único',
       highlighted: false,
-      cta: 'Empezar con Básico',
+      cta: 'Quiero empezar',
       features: [
-        { label: 'Asistente de preguntas frecuentes', included: true },
-        { label: 'Captación de datos del cliente', included: true },
-        { label: 'Información de servicios, horarios y precios', included: true },
-        { label: 'Agendado automático + Google Calendar', included: false },
-        { label: 'Recordatorios y seguimiento', included: false },
-        { label: 'Panel de control y soporte prioritario', included: false },
+        { label: 'Configuramos el asistente con la información de tu negocio', included: true },
+        { label: 'Entrenamiento con tus servicios, precios, horarios y tono', included: true },
+        { label: 'Conexión de tu WhatsApp y tu Google Calendar', included: true },
+        { label: 'Pruebas contigo antes de activarlo', included: true },
+        { label: 'Puesta en marcha y traspaso del control', included: true },
       ],
     },
     {
-      id: 'profesional',
-      name: 'Profesional',
-      tagline: 'Para negocios que viven de citas',
-      priceHint: 'cuota mensual',
+      id: 'suscripcion',
+      name: 'Suscripción IA para tu WhatsApp',
+      tagline: 'Tu asistente activo, atendiendo y agendando por ti',
+      price: '59 €',
+      priceHint: 'al mes, sin permanencia',
       highlighted: true,
-      cta: 'Elegir Profesional',
+      cta: 'Lo quiero para mi WhatsApp',
       features: [
-        { label: 'Todo lo del plan Básico', included: true },
-        { label: 'Agendado automático de citas', included: true },
-        { label: 'Conexión en tiempo real con Google Calendar', included: true },
-        { label: 'Confirmaciones y visible desde tu PC', included: true },
-        { label: 'Derivación a persona real', included: true },
-        { label: 'Panel de control avanzado', included: false },
-      ],
-    },
-    {
-      id: 'premium',
-      name: 'Premium',
-      tagline: 'Para automatizar de verdad',
-      priceHint: 'cuota mensual',
-      highlighted: false,
-      cta: 'Hablar por WhatsApp',
-      features: [
-        { label: 'Todo lo del plan Profesional', included: true },
-        { label: 'Recordatorios anti-ausencia', included: true },
-        { label: 'Seguimiento de clientes y reprogramación', included: true },
-        { label: 'Panel completo de conversaciones y reservas', included: true },
-        { label: 'Mejoras continuas del asistente', included: true },
-        { label: 'Soporte prioritario', included: true },
+        { label: 'Respuestas automáticas 24/7 con la info de tu negocio', included: true },
+        { label: 'Agendado de citas con disponibilidad real', included: true },
+        { label: 'Sincronización en tiempo real con Google Calendar', included: true },
+        { label: 'Confirmaciones, recordatorios y reprogramaciones', included: true },
+        { label: 'Panel de conversaciones y mejoras continuas incluidas', included: true },
       ],
     },
   ];
@@ -154,7 +252,7 @@ export class ContentService {
       quote:
         'Recuperé las tardes para clientas. El asistente resuelve dudas de tratamientos y reserva sola.',
       author: 'Demo · Centro de estética',
-      business: 'Estudio nude (ejemplo)',
+      business: 'Estudio Aurora (ejemplo)',
     },
     {
       quote:

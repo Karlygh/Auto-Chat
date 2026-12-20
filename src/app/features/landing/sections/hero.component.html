@@ -1,0 +1,57 @@
+<section id="inicio" class="hero">
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <span class="eyebrow">{{ content.hero.eyebrow }}</span>
+      <h1>{{ content.hero.title }}</h1>
+      <p class="hero__subtitle">{{ content.hero.subtitle }}</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" [href]="waLink">
+          {{ content.hero.primaryCta }}
+        </a>
+        <a class="btn btn--ghost" href="#demo">{{ content.hero.secondaryCta }}</a>
+      </div>
+      <p class="hero__trust">{{ content.hero.trustLine }}</p>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="wa-phone">
+        <div class="wa-head">
+          <span class="wa-head__avatar">AC</span>
+          <div class="wa-head__meta">
+            <b>Tu negocio · Auto-Chat</b>
+            <small>en línea</small>
+          </div>
+          <span class="wa-head__dots"><i></i><i></i><i></i></span>
+        </div>
+        <div class="wa-chat">
+          <span class="wa-day">HOY</span>
+          <div class="wa-msg wa-msg--in" style="--d: 0.2s">
+            ¿Mañana hay hueco a las 9? <em>9:02</em>
+          </div>
+          <div class="wa-msg wa-msg--out" style="--d: 1.4s">
+            Sí, reservado: mañana 9:00. Ya lo tienes en tu calendario.
+            <em>9:02 <b class="wa-check">✓✓</b></em>
+          </div>
+          <div class="wa-msg wa-msg--in" style="--d: 2.8s">
+            Perfecto, gracias <em>9:03</em>
+          </div>
+          <div class="wa-typing" style="--d: 4s"><i></i><i></i><i></i></div>
+        </div>
+        <div class="wa-foot">
+          <span class="wa-foot__field">Mensaje</span>
+          <span class="wa-foot__mic">
+            <svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2Z"/></svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="wa-sync">
+        <span class="wa-sync__title">Google Calendar</span>
+        <div class="wa-sync__event">
+          <b>09:00 – 09:45</b> · Cita nueva desde WhatsApp
+        </div>
+        <span class="wa-sync__note">sincronizado ahora mismo</span>
+      </div>
+    </div>
+  </div>
+</section>

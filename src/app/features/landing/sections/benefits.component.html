@@ -1,0 +1,46 @@
+<section id="beneficios" class="section">
+  <div class="container">
+    <span class="eyebrow">Beneficios</span>
+    <h2 class="section-title">Menos mensajes. Más clientes. Tu tiempo de vuelta.</h2>
+    <p class="section-lead">Toca cada tarjeta para ver el detalle de cómo se consigue.</p>
+    <div class="grid grid--4">
+      @for (b of content.benefits; track b.title; let i = $index) {
+        <ui-card
+          class="benefit reveal"
+          appReveal
+          [class.benefit--open]="isOpen(b.title)"
+          [style.--reveal-delay]="i * 60 + 'ms'"
+          [title]="b.title"
+        >
+          <p class="muted">{{ b.text }}</p>
+          <div class="benefit__more">
+            <div class="benefit__more-inner">
+              <p class="benefit__detail">{{ b.detail }}</p>
+            </div>
+          </div>
+          <button
+            class="benefit__toggle"
+            type="button"
+            [attr.aria-expanded]="isOpen(b.title)"
+            (click)="toggle(b.title)"
+          >
+            {{ isOpen(b.title) ? 'Ver menos' : 'Ver más' }}
+          </button>
+        </ui-card>
+      }
+    </div>
+
+    <div class="features reveal" appReveal>
+      <h3>Todo lo que incluye tu asistente</h3>
+      <ul class="features__list">
+        @for (f of content.features; track f) {
+          <li>{{ f }}</li>
+        }
+      </ul>
+      <p class="features__note">
+        Y si un día hace falta hablar con una persona, el asistente te pasa la conversación
+        ya resumida. Tú decides siempre cuándo intervenir.
+      </p>
+    </div>
+  </div>
+</section>

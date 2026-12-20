@@ -7,30 +7,8 @@ import { CardComponent } from '@shared/ui/card.component';
   selector: 'app-use-cases',
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [CardComponent],
-  template: `
-    <section id="sectores" class="section">
-      <div class="container">
-        <span class="eyebrow">Para tu negocio</span>
-        <h2 class="section-title">Si vives de citas, esto trabaja para ti.</h2>
-        <div class="grid grid--4">
-          @for (uc of content.useCases; track uc.sector) {
-            <ui-card [icon]="uc.icon" [title]="uc.sector">
-              <p class="muted">{{ uc.benefit }}</p>
-            </ui-card>
-          }
-        </div>
-      </div>
-    </section>
-  `,
-  styles: [
-    `
-      .muted {
-        color: var(--c-muted);
-        font-size: 0.9rem;
-        margin: 0;
-      }
-    `,
-  ],
+  templateUrl: './use-cases.component.html',
+  styleUrl: './use-cases.component.scss',
 })
 export class UseCasesComponent {
   readonly content = inject(ContentService);
