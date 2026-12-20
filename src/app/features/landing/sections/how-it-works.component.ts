@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ContentService } from '@core/services/content.service';
 import { RevealDirective } from '@shared/ui/reveal.directive';
 
-/** Sección 4 · Cómo funciona: vídeo (próximamente) + tres pilares visuales. */
+/** Sección 4 · Cómo funciona: vídeo explicativo + tres pilares visuales. */
 @Component({
   selector: 'app-how-it-works',
   changeDetection: ChangeDetectionStrategy.OnPush,

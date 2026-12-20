@@ -24,7 +24,7 @@ export interface PlanFeature {
 }
 
 export interface PricingPlan {
-  id: 'inicial' | 'suscripcion';
+  id: 'mensual' | 'anual';
   name: string;
   tagline: string;
   price: string;

@@ -1,3 +1,16 @@
+.sectores {
+  background:
+    radial-gradient(52rem 26rem at 12% -10%, rgba(37, 99, 235, 0.32), transparent 62%),
+    radial-gradient(42rem 22rem at 95% 110%, rgba(14, 165, 233, 0.2), transparent 60%),
+    linear-gradient(155deg, #0b1b33 0%, #10265c 100%);
+  color: #fff;
+}
+.sectores .eyebrow {
+  color: var(--c-accent-soft);
+}
+.sectores .section-title {
+  color: #fff;
+}
 .muted {
   color: var(--c-muted);
   font-size: 0.9rem;

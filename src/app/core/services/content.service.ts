@@ -112,14 +112,14 @@ export class ContentService {
   ];
 
   readonly useCases: UseCase[] = [
-    { sector: 'Clínicas dentales', icon: 'CD', benefit: 'Agendan citas y recuerdan consultas sin llamadas.' },
-    { sector: 'Estética y peluquería', icon: 'EP', benefit: 'Responden dudas de tratamientos y reservan sesión.' },
-    { sector: 'Fisioterapia y psicología', icon: 'FP', benefit: 'Gestionan sesiones con discreción y puntualidad.' },
-    { sector: 'Asesorías y abogados', icon: 'AL', benefit: 'Filtran consultas y agendan reuniones con datos previos.' },
-    { sector: 'Gimnasios y nutrición', icon: 'GN', benefit: 'Organizan clases de prueba y horarios sin llamadas.' },
-    { sector: 'Talleres y veterinarias', icon: 'TV', benefit: 'Reciben solicitudes y colocan citas en la agenda del PC.' },
-    { sector: 'Academias y consultores', icon: 'AC', benefit: 'Convierten interesados en matrículas el mismo día.' },
-    { sector: 'Cualquier negocio con cita previa', icon: 'CN', benefit: 'Atiende mejor sin contratar más personal.' },
+    { sector: 'Clínicas dentales', icon: '🦷', benefit: 'Agendan citas y recuerdan consultas sin llamadas.' },
+    { sector: 'Estética y peluquería', icon: '💇‍♀️', benefit: 'Responden dudas de tratamientos y reservan sesión.' },
+    { sector: 'Fisioterapia y psicología', icon: '🧘', benefit: 'Gestionan sesiones con discreción y puntualidad.' },
+    { sector: 'Asesorías y abogados', icon: '📁', benefit: 'Filtran consultas y agendan reuniones con datos previos.' },
+    { sector: 'Gimnasios y nutrición', icon: '💪', benefit: 'Organizan clases de prueba y horarios sin llamadas.' },
+    { sector: 'Talleres y veterinarias', icon: '🔧', benefit: 'Reciben solicitudes y colocan citas en la agenda del PC.' },
+    { sector: 'Academias y consultores', icon: '🎓', benefit: 'Convierten interesados en matrículas el mismo día.' },
+    { sector: 'Cualquier negocio con cita previa', icon: '📅', benefit: 'Atiende mejor sin contratar más personal.' },
   ];
 
   /** Flujos visuales: ejemplos simulados de cómo actúa la IA (cita y consulta). */
@@ -205,41 +205,41 @@ export class ContentService {
 
   readonly plans: PricingPlan[] = [
     {
-      id: 'inicial',
-      name: 'Pago inicial',
-      tagline: 'Implementación acompañada de tu asistente',
-      price: '139 €',
-      priceHint: 'pago único',
+      id: 'mensual',
+      name: 'Plan Mensual',
+      tagline: 'Para empezar sin compromiso',
+      price: '69 €',
+      priceHint: 'al mes, sin permanencia',
       highlighted: false,
-      cta: 'Quiero empezar',
+      cta: 'Lo quiero mes a mes',
       features: [
-        { label: 'Configuramos el asistente con la información de tu negocio', included: true },
-        { label: 'Entrenamiento con tus servicios, precios, horarios y tono', included: true },
-        { label: 'Conexión de tu WhatsApp y tu Google Calendar', included: true },
-        { label: 'Pruebas contigo antes de activarlo', included: true },
-        { label: 'Puesta en marcha y traspaso del control', included: true },
+        { label: 'Respuestas automáticas 24/7 con la info de tu negocio', included: true },
+        { label: 'Agendado de citas y sincronización con Google Calendar', included: true },
+        { label: 'Confirmaciones, recordatorios y reprogramaciones', included: true },
+        { label: 'Licencias de ManyChat y WhatsApp incluidas en la cuota', included: true },
+        { label: 'Mantenimiento y soporte, sin permanencia', included: true },
       ],
     },
     {
-      id: 'suscripcion',
-      name: 'Suscripción IA para tu WhatsApp',
-      tagline: 'Tu asistente activo, atendiendo y agendando por ti',
-      price: '59 €',
-      priceHint: 'al mes, sin permanencia',
+      id: 'anual',
+      name: 'Plan Anual',
+      tagline: 'El precio más bajo, pagando un año por adelantado',
+      price: '60 €',
+      priceHint: 'al mes · facturado anual (720 €/año)',
       highlighted: true,
-      cta: 'Lo quiero para mi WhatsApp',
+      cta: 'Lo quiero con el plan anual',
       features: [
         { label: 'Respuestas automáticas 24/7 con la info de tu negocio', included: true },
-        { label: 'Agendado de citas con disponibilidad real', included: true },
-        { label: 'Sincronización en tiempo real con Google Calendar', included: true },
+        { label: 'Agendado de citas y sincronización con Google Calendar', included: true },
         { label: 'Confirmaciones, recordatorios y reprogramaciones', included: true },
-        { label: 'Panel de conversaciones y mejoras continuas incluidas', included: true },
+        { label: 'Licencias de ManyChat y WhatsApp incluidas en la cuota', included: true },
+        { label: 'Precio bloqueado 12 meses: ahorras 108 €', included: true },
       ],
     },
   ];
 
   readonly setupNote =
-    'Todos los planes incluyen una implementación inicial: configuramos el asistente con la información de tu negocio y lo probamos contigo antes de activarlo.';
+    'La instalación (139 €, pago único) es igual en ambos planes: configuramos el asistente con la información de tu negocio y lo probamos contigo antes de activarlo.';
 
   readonly testimonials: Testimonial[] = [
     {

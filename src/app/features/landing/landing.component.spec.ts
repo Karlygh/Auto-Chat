@@ -1,16 +1,20 @@
 import { TestBed, type ComponentFixture } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { LandingComponent } from './landing.component';
 
 describe('LandingComponent', () => {
   let fixture: ComponentFixture<LandingComponent>;
 
   beforeEach(async () => {
-    await TestBed.configureTestingModule({ imports: [LandingComponent] }).compileComponents();
+    await TestBed.configureTestingModule({
+      imports: [LandingComponent],
+      providers: [provideRouter([])],
+    }).compileComponents();
     fixture = TestBed.createComponent(LandingComponent);
     fixture.detectChanges();
   });
 
-  it('renders all 11 narrative sections in order', () => {
+  it('renders all 12 narrative sections in order', () => {
     const ids = Array.from(
       fixture.nativeElement.querySelectorAll('main section[id]'),
     ).map((s: Element) => s.id);
@@ -18,6 +22,7 @@ describe('LandingComponent', () => {
     expect(ids).toEqual([
       'inicio', // hero
       'demo',
+      'tiempo-dinero',
       'ejemplo',
       'solucion',
       'como-funciona',
@@ -41,7 +46,14 @@ describe('LandingComponent', () => {
     expect(links.length).toBeGreaterThanOrEqual(3);
   });
 
-  it('renders two pricing boxes with the subscription featured', () => {
+  it('navbar links point to landing sections through router fragments', () => {
+    const hrefs = Array.from(
+      fixture.nativeElement.querySelectorAll('header nav a'),
+    ).map((a: Element) => a.getAttribute('href'));
+    expect(hrefs).toEqual(['/#como-funciona', '/#planes', '/#faq']);
+  });
+
+  it('renders two pricing plans with the annual one featured', () => {
     const plans = fixture.nativeElement.querySelectorAll('.plan');
     expect(plans.length).toBe(2);
     expect(fixture.nativeElement.querySelectorAll('.plan--featured').length).toBe(1);

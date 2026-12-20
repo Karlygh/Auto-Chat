@@ -1,0 +1,433 @@
+
+===== PÁGINA undefined =====
+GUÍA PROFESIONAL  ·  EDICIÓN DICIEMBRE 2026
+MANUAL
+DEFINITIVO DE
+WHATSAPP
+Automatización de WhatsApp
+para negocios locales
+Guía paso a paso para instalar un asistente virtual que responde, agenda citas
+y atiende a los clientes de tu negocio 24/7.
+LA CAJA DE HERRAMIENTAS
+ManyChat   ·   Cal.com   ·   Carrd   ·   Google Calendar
+150 € 59 €/mes 35 €/mes
+Instalación única Mantenimiento Beneficio neto
+Web + bot + calendario Licencias + soporte Por cada cliente activo
+Chiclana de la Frontera  ·  Cádiz 19 de diciembre de 2026
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+Contenido
+Todo lo que necesitas para montar y vender tu servicio de automatización.
+1. Introducción al modelo de negocio  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 2
+2. Las 4 herramientas que vas a usar  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 3
+3. Configuración paso a paso (con clics exactos)  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 4
+4. El “Modo Humano” explicado al dueño  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 8
+5. Estrategia de precios y cobro  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 9
+6. Guion de venta presencial  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 10
+7. Checklist final de entrega  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+8. Preguntas frecuentes  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 11
+Conclusión  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  . 12
+En 2 horas tienes tu primer cliente funcionando
+Este manual cubre el circuito completo: las 4 herramientas, la configuración clic a clic, el modo humano, los
+precios, el guion de venta, la checklist de entrega y las preguntas frecuentes.
+Guía profesional para negocios locales Página 1
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+1. Introducción al modelo de negocio
+¿Qué vas a vender?
+Vas a instalar un asistente virtual de WhatsApp para negocios locales que:
+• Responde preguntas frecuentes al instante  (horarios, precios, parking).
+• Agenda citas automáticamente  en el Google Calendar del dueño.
+• Avisa al dueño  cuando un cliente necesita atención humana.
+• Funciona 24/7  sin que el dueño haga nada.
+Tu propuesta de valor
+“Por 150€ de instalación única + 59€/mes, el dueño del negocio se olvida de contestar mensajes
+repetitivos y pierde menos clientes por no responder a tiempo.”
+Tus números reales
+Concepto Importe Detalle
+Ingreso mensual por cliente 59 € Cuota de mantenimiento
+Costes mensuales por cliente ≈24 € ManyChat + WhatsApp (Meta)
+Beneficio neto 35 € / mes Por cada cliente activo
+Beneficio inicial 150 € Pago único por la instalación
+Con 10 clientes activos ganas 350 €/mes pasivos  después del trabajo inicial. Cada cliente nuevo
+suma 35 € de beneficio recurrente y 150 € de entrada.
+Guía profesional para negocios locales Página 2
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+2. Las 4 herramientas que vas a usar
+Cuatro piezas, cada una con una función clara. Las dos primeras hacen el trabajo; las dos siguientes son la
+cara visible y la agenda del negocio.
+El cerebro El libro de citas
+1 · ManyChat 2 · Cal.com
+Qué es:  el programa que lee los mensajes de Qué es:  la herramienta que muestra los días y horas
+WhatsApp y responde automáticamente. libres para reservar.
+Precio:  20 €/mes (Plan Pro obligatorio). Precio:  GRATIS (el plan gratuito es suficiente).
+Quién lo paga:  TÚ (lo incluyes en los 59 € que cobras Quién lo paga:  nadie.
+al cliente). Web:  cal.com
+Web:  manychat.com Por qué este y no Calendly:
+Por qué este y no otro:
+• Más flexible en el plan gratuito.
+• Es socio oficial de Meta: WhatsApp no te bloquea el
+• Open-source: no te suben los precios
+número.
+arbitrariamente.
+• Editor visual de “arrastrar y soltar”: no necesitas
+• Se integra perfectamente con ManyChat y Google
+programar.
+Calendar.
+• Tiene integración nativa con calendarios.
+• App móvil para que el dueño conteste manualmente
+cuando sea necesario.
+La web sencilla La agenda real
+3 · Carrd 4 · Google Calendar
+Qué es:  una página web de una sola pantalla para que Qué es:  el calendario que el dueño ya usa en su móvil.
+el negocio tenga un enlace profesional. Precio:  GRATIS.
+Precio:  19 € al año (no al mes). Quién lo paga:  el cliente (ya lo tiene con su Gmail).
+Quién lo paga:  TÚ (inversión anual).
+Web:  carrd.co Por qué es clave:
+Por qué esta y no WordPress:
+• Las citas aparecen donde el dueño ya mira cada
+• Se monta en 15 minutos. día.
+• Carga instantáneamente. • No tiene que aprender ninguna agenda nueva.
+• Permite usar dominio propio sin branding. • Cal.com leerá sus huecos libres automáticamente.
+• Perfecta para una landing page simple.
+Coste real de las herramientas para ti:  20 €/mes  (ManyChat Pro) +  ≈2–3 €/mes  de conversaciones con Meta +
+1,50 €/mes  de Carrd (19 €/año prorrateados) =  ≈24 €/mes . Cal.com y Google Calendar son gratis.
+Guía profesional para negocios locales Página 3
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+3. Configuración paso a paso (con clics exactos)
+Sigue las fases en orden. Tiempo total estimado la primera vez:  2 horas y 10 minutos . Con la plantilla maestra
+ya creada, cada cliente nuevo te llevará  30–45 minutos .
+FASE 1 · Preparación del entorno (15 minutos)
+1.1     Abre tu navegador y crea 3 pestañas:
+• Pestaña 1:  https://manychat.com
+• Pestaña 2:  https://cal.com
+• Pestaña 3:  https://carrd.co
+1.2     Crea tus cuentas:
+• ManyChat:  regístrate con tu email. Activa la prueba gratuita de 7 días del Plan Pro.
+• Cal.com:  regístrate con un email tipo citas@tunegocio.com o tu email personal.
+• Carrd:  regístrate con tu email (plan gratuito para practicar; luego subirás a Pro).
+1.3     Ten a mano tu número de móvil personal para recibir los WhatsApps de prueba.
+FASE 2 · Configuración del calendario en Cal.com (20 minutos)
+2.1     En Cal.com, inicia sesión y ve al menú lateral izquierdo.
+2.2     Haz clic en  “Apps”  o  “Conexiones” .
+2.3     Busca  “Google Calendar”  y haz clic en el botón  “Connect” .
+2.4     Se abrirá una ventana de Google. Inicia sesión con la cuenta de Google del dueño del negocio (o la tuya
+para pruebas) y haz clic en  “Permitir”  para dar acceso.
+2.5     Vuelve al menú principal de Cal.com y haz clic en  “Event Types”  (Tipos de eventos).
+2.6     Haz clic en el botón  “+ New”  (Nuevo) o  “+ Create” .
+2.7     Configura el evento así:
+Campo Valor
+Title Cita - 30 min
+Description Reserva tu cita con nosotros
+Duration 30 minutos
+Location Déjalo como  “In Person”  o  “Link meets”
+Availability Déjalo por defecto (usará los huecos libres de Google Calendar)
+2.8     Haz clic en  “Save”  (Guardar).
+2.9     Copia la URL del evento creado (será algo como  cal.com/tu-usuario/cita-30-min ). La necesitarás más
+adelante.
+FASE 3 · Construcción del chatbot en ManyChat (45 minutos)
+Paso 3.1 · Conectar WhatsApp
+•     En ManyChat, haz clic en tu avatar (arriba a la derecha) y ve a  “Settings”  (Configuración).
+•     En el menú lateral, haz clic en  “WhatsApp” .
+•     Haz clic en  “Connect”  o  “Add Phone Number” .
+•     ManyChat te guiará para vincular tu cuenta de Facebook Business. Si no tienes una, créala en
+business.facebook.com  (es gratis).
+Guía profesional para negocios locales Página 4
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+•     Sigue los pasos para verificar el número de teléfono del negocio.
+IMPORTANTE:  activa el  “Test Mode”  (Modo Prueba) para poder probar con tu número sin gastar créditos de
+Meta todavía.
+Paso 3.2 · Crear el flujo principal
+•     En el menú lateral de ManyChat, haz clic en  “Automation” .
+•     Haz clic en  “Flows”  y luego en  “+ New Flow”  (Nuevo flujo).
+•     Selecciona  “Start from Scratch”  (Empezar desde cero).
+Paso 3.3 · Configurar el disparador (Trigger)
+•     Haz clic en el nodo  “Starting Step”  (Paso inicial) que aparece en el centro.
+•     En el panel derecho, busca la sección  “Triggers”  (Disparadores).
+•     Haz clic en  “Add Trigger”  y selecciona  “Keyword”  (Palabra clave).
+Escribe estas palabras clave (una por línea):
+hola · buenas · cita · reservar · precio · horario · direccion · cancelar · humano · persona · ayuda
+•     Haz clic en  “Save”  (Guardar).
+Paso 3.4 · Crear el menú principal
+•     Haz clic en el botón  “+”  debajo del nodo  “Starting Step”  para añadir un nuevo bloque.
+•     Selecciona  “WhatsApp Message”  (Mensaje de WhatsApp).
+•     En el campo de texto, escribe el siguiente mensaje:
+MENSAJE DEL BOT
+¡Hola! Bienvenido/a a  [NOMBRE DEL NEGOCIO] .
+Soy el asistente virtual y estoy aquí para ayudarte a gestionar tu cita o resolver tus dudas al instante, sin
+esperas. ¿En qué puedo ayudarte hoy?
+Debajo del texto, haz clic en  “Add Button”  (Añadir botón) y crea  4 botones :
+Botón 1 Agendar cita Lleva a la rama de reserva (paso 3.5)
+Botón 2 Información Horario, ubicación, precios (paso 3.6)
+Botón 3 Modificar o cancelar cita Activa el modo humano (paso 3.7)
+Botón 4 Hablar con una persona Activa el modo humano (paso 3.7)
+Paso 3.5 · Crear la rama de “Agendar cita”
+•     Haz clic en el botón  “Agendar cita”  para crear una nueva rama.
+•     Añade un nuevo bloque  “WhatsApp Message”  y escribe:
+MENSAJE DEL BOT
+¡Perfecto! Para asignarte el tiempo y al profesional adecuado, ¿qué tipo de servicio necesitas?
+Añade  3 botones :
+• Servicio Básico / Consulta
+• Servicio Estándar / Principal
+• Servicio Avanzado / Especializado
+Guía profesional para negocios locales Página 5
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+Conecta  CUALQUIERA  de los 3 botones a una nueva acción:
+•     Haz clic en el botón y arrastra la línea hacia un nuevo bloque.
+•     Selecciona  “Action”  (Acción) >  “Calendar”  >  “Show Calendar” .
+•     En la configuración de la acción, selecciona el calendario de  Cal.com  que creaste en la Fase 2.
+•     Después de la acción del calendario, añade un bloque  “WhatsApp Message”  final:
+MENSAJE FINAL
+¡Listo!  ✓  Tu cita ha sido agendada correctamente. Te llegará un recordatorio 24 h antes. ¿Necesitas algo más?
+Botones:  Volver al inicio  ·  No, gracias
+Paso 3.6 · Crear la rama de “Información”
+•     Haz clic en el botón  “Información”  para crear una nueva rama.
+•     Añade un bloque  “WhatsApp Message”  y escribe:
+MENSAJE DEL BOT
+Aquí tienes la información clave de  [NOMBRE DEL NEGOCIO] :
+Horario:  [Ej: Lunes a Viernes de 9:00 a 18:00]
+Ubicación:  [Dirección completa, Chiclana de la Frontera]
+Aparcamiento:  [Ej: Zona azul en la puerta / Parking público a 50 m]
+Precios:  [Ej: Desde XX€. Los presupuestos finales se confirman tras la valoración]
+¿Te ayudo a reservar tu hueco ahora?
+Añade  2 botones :
+• Sí, agendar cita  (conéctalo a la acción del calendario).
+• No, gracias.
+Paso 3.7 · Crear la rama de “Modificar / Cancelar” o “Hablar con una persona” (Modo Humano)
+•     Haz clic en el botón  “Modificar o cancelar cita”  y también en  “Hablar con una persona” .
+•     Conecta  AMBOS  botones al mismo bloque de acciones (no de mensaje).
+•     Añade un bloque  “Action”  (Acción) con estas 3 acciones en orden:
+ACCIÓN 1 · SEND EMAIL
+Haz clic en  “Add Action” > “Send Email” .
+To:  [EMAIL DEL DUEÑO]
+Subject:  “Alerta: Cliente requiere atención manual - {{first_name}}”
+Body:  “Hola, el cliente {{first_name}} (Tel: {{phone}}) ha solicitado hablar con una persona o modificar/cancelar
+su cita. Por favor, revísalo y responde desde la app de ManyChat.”
+ACCIÓN 2 · PAUSE BOT
+Haz clic en  “Add Action” > “Pause Bot” .
+Configura:  Pause for 24 hours  (Pausar durante 24 horas).
+ACCIÓN 3 · ADD TAG
+Haz clic en  “Add Action” > “Add Tag” .
+Escribe la etiqueta:  Requiere_Humano
+Después de estas 3 acciones, añade un bloque  “WhatsApp Message”  final:
+Guía profesional para negocios locales Página 6
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+MENSAJE DEL BOT
+Entendido. Un momento, le paso con nuestro equipo para gestionarlo personalmente y darte la mejor solución.
+Paso 3.8 · Guardar y publicar
+•     Haz clic en el botón  “Publish”  (Publicar) arriba a la derecha.
+•     Confirma la publicación.
+FASE 4 · Crear la web en Carrd (15 minutos)
+4.1     Inicia sesión en Carrd.co.
+4.2     Haz clic en  “New Site”  (Nuevo sitio).
+4.3     Selecciona una plantilla en blanco o una plantilla simple de  “Landing Page” .
+4.4     Añade estos elementos:
+Elemento Contenido / configuración
+Texto:  Reserva tu cita en [NOMBRE DEL NEGOCIO]
+Text (Título)
+Estilo: grande, centrado, negrita
+Texto:  Atención inmediata y reservas 24/7 por WhatsApp
+Text (Subtítulo)
+Estilo: más pequeño, centrado
+Label:  Agendar por WhatsApp
+Button (Botón) URL:
+https://wa.me/34600000000?text=Hola, quiero agendar una cita
+Image (Opcional) Sube el logo del negocio si lo tienes.
+IMPORTANTE:  cambia  34600000000  por el número de WhatsApp que conectaste en ManyChat (con código
+de país  34  para España, sin espacios ni guiones).
+4.5     Haz clic en  “Publish”  (Publicar).
+4.6     Guarda la URL de tu web (será algo como  tuweb.carrd.co ).
+FASE 5 · Prueba de fuego (15 minutos)
+Prueba 1 · Agendamiento
+•     Abre tu WhatsApp personal en tu móvil.
+•     Escribe al número del bot:  hola . Debe responder con el menú principal.
+•     Pulsa  “Agendar cita”  y después cualquier servicio.
+•     Debe abrirse la ventana de Cal.com dentro de WhatsApp.
+•     Reserva una cita para mañana a las 10:00.
+•     Verifica: abre tu Google Calendar. La cita debe aparecer allí automáticamente.
+Guía profesional para negocios locales Página 7
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+Prueba 2 · Modo humano
+•     En el mismo chat de WhatsApp, escribe:  quiero hablar con una persona .
+•     El bot debe responder:  “Entendido. Un momento, le paso con nuestro equipo…”
+Verificación Qué debes comprobar
+Verifica 1 · Email Revisa tu correo electrónico. Debe haber llegado la alerta.
+Abre la app móvil de ManyChat (descárgala si no la tienes). Ve a la pestaña  “Inbox”
+Verifica 2 · App
+(Bandeja de entrada). Verás el chat de tu número. Responde manualmente:  “Hola, soy el
+ManyChat
+dueño, ¿en qué te ayudo?”
+Verifica 3 · Recepción El mensaje debe llegar a tu WhatsApp personal.
+Verifica 4 · El bot
+El bot  NO  debe responder por encima. Está pausado.
+callado
+4. El “Modo Humano” explicado al dueño
+Cómo funciona (explícaselo así al dueño)
+“Mira, cuando un cliente escribe  ‘quiero hablar con una persona’ , el sistema hace
+TÚ
+3 cosas automáticamente:
+SISTEMA
+1. Te envía un email diciendo  ‘¡Alerta! El cliente X necesita ayuda’ .
+SISTEMA
+2. Se calla (se pausa) para ese cliente durante  24 horas .
+SISTEMA
+3. Le dice al cliente que le va a pasar con el equipo.
+Entonces tú recibes el email, abres la app de ManyChat en tu móvil, vas a  ‘Inbox’ ,
+TÚ ves el chat de ese cliente y le contestas directamente. El cliente recibe tu mensaje
+como si fueras tú escribiendo desde WhatsApp normal.
+Cuando termines de hablar con él, pulsas el botón  ‘Resume’  (Reanudar) en
+TÚ
+ManyChat y el bot vuelve a estar activo para ese cliente.”
+⚠  REGLA DE ORO
+Cuando el bot se pausa,  NO contestes desde tu WhatsApp normal . Contesta  SIEMPRE desde la app de
+ManyChat . Si contestas desde WhatsApp normal, el bot se volverá loco y le contestará por encima.
+Guía profesional para negocios locales Página 8
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+5. Estrategia de precios y cobro
+Tus precios (actualizados a diciembre de 2026)
+Concepto Precio Qué incluye
+Web en Carrd + configuración del bot + conexión con Google
+Pago único de instalación 150 €
+Calendar + formación de 15 minutos al dueño.
+Licencia de ManyChat Pro + costes de WhatsApp + soporte
+Mantenimiento mensual 59 €/mes
+técnico + actualizaciones.
+Tus costes reales por cliente
+Coste Importe mensual
+ManyChat Pro 20 €/mes
+WhatsApp (Meta) ≈2–3 €/mes (las primeras 1.000 conversaciones son gratis)
+Carrd (prorrateado) 1,50 €/mes (19 € al año)
+TOTAL ≈24 €/mes
+Tu beneficio neto
+59 € (ingreso) − 24 € (coste) = 35 € al mes por cliente
+Cómo cobrar (en mano, sin Stripe)
+Día de la instalación
+Cobras los  150 €  de instalación (efectivo o Bizum).
+Mensualidad
+Acuerdas un día fijo de cobro (ej.:  “El día 5 de cada mes” ). Cada mes, el día 1 le envías un WhatsApp al dueño:
+PLANTILLA DE WHATSAPP · RECIBO MENSUAL
+¡Hola  [Nombre] ! Aquí tienes el recibo de este mes del mantenimiento de tu asistente virtual ( 59 € ).
+Me dices cuando lo tengas listo por Bizum y te lo agradezco.
+¡El bot ha funcionado genial este mes: te ha ahorrado  X consultas !
+[Tu número de Bizum]
+Truco psicológico:  siempre recuerda el valor que le has aportado (“te ha ahorrado tiempo”, “te agendó X
+citas”). Así pagar los 59 € le parecerá una inversión y no un gasto.
+Guía profesional para negocios locales Página 9
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+6. Guion de venta presencial
+Palabra por palabra, para decirlo en persona:
+Mira,  [Nombre] , te voy a ser totalmente transparente con los números para que no
+TÚ
+haya sorpresas. Funcionamos con dos partes, como cualquier servicio profesional:
+SISTEMA
+1. EL PAGO ÚNICO DE HOY: 150 €
+Con esto cubro mi trabajo de estas horas:
+• Te creo una web sencilla y profesional (tipo  reservas.tunegocio.com ) para que la
+pongas en tu Instagram.
+• Instalo y configuro el chatbot de WhatsApp a medida con tus precios, horarios y
+preguntas.
+TÚ
+• Conecto todo con tu Google Calendar para que las citas te lleguen solas.
+• Me quedo 15 minutos contigo enseñándote cómo usar la app para contestar
+cuando el bot te avise.
+→ Con esto, el sistema queda montado y listo para funcionar.
+SISTEMA
+2. LA CUOTA MENSUAL: 59 € AL MES
+¿Por qué hay que pagar esto? Porque la inteligencia artificial no es un programa que
+se instala y se olvida. Es un servicio que está ‘vivo’:
+• Cubre la licencia oficial del software (ManyChat) para que WhatsApp no te bloquee
+TÚ el número.
+• Cubre los costes de las conversaciones con Meta (WhatsApp).
+• Incluye mi mantenimiento: si cambias un precio, un horario o algo falla, yo lo arreglo
+sin que tú tengas que llamar a ningún informático caro.
+→ Es decir, por menos de 2 € al día te olvidas de contestar mensajes repetitivos y el
+TÚ
+sistema se mantiene solo.
+¿Te hace sentido esta forma de trabajar? Si te parece bien, hoy mismo dejamos la
+TÚ
+configuración lista y en 48 horas lo tienes funcionando.
+Guía profesional para negocios locales Página 10
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+7. Checklist final de entrega
+Antes de entregar el proyecto al cliente, verifica estos 5 puntos:
+1. Conexión del calendario
+☐     ¿Cal.com está conectado al Google Calendar del dueño?
+☐     ¿ManyChat tiene acceso al calendario de Cal.com?
+2. Notificación por email
+☐     ¿La acción “Send Email” está configurada con el email correcto del dueño?
+☐     ¿Has probado a enviarte un email de prueba?
+3. Modo humano
+☐     ¿La acción “Pause Bot” está configurada para 24 horas?
+☐     ¿Has probado a escribir “quiero hablar con una persona” y verificar que el bot se pausa?
+4. Prueba de fuego
+☐     ¿Has probado a agendar una cita y verificar que aparece en Google Calendar?
+☐     ¿Has probado el modo humano y verificado que puedes contestar manualmente desde la app de
+ManyChat?
+5. Formación al dueño
+☐     ¿Le has explicado que debe usar la app de ManyChat (no WhatsApp normal) cuando el bot se pausa?
+☐     ¿Le has enseñado dónde está la pestaña “Inbox” en la app de ManyChat?
+☐     ¿Le has enseñado cómo pulsar “Resume” para reactivar el bot?
+8. Preguntas frecuentes
+P: ¿Qué pasa si WhatsApp me bloquea el número?
+R:  No pasará si usas ManyChat (socio oficial de Meta). ManyChat usa la API oficial de WhatsApp, no
+herramientas “piratas” que escanean códigos QR. Es 100 % seguro.
+P: ¿Qué pasa si el dueño quiere cambiar un precio o un horario?
+R:  Te envía un WhatsApp y tú lo cambias en ManyChat en 2 minutos. Está incluido en los 59 €/mes de
+mantenimiento.
+P: ¿Qué pasa si el dueño quiere cancelar el servicio mensual?
+R:  Puede cancelar en cualquier momento con 15 días de preaviso. Tú desactivas el bot en ManyChat y se
+acabó.
+P: ¿Qué pasa si el bot no entiende algo que le pregunta el cliente?
+R:  El cliente puede escribir “humano” o “persona” en cualquier momento y el bot se pausa automáticamente
+para que el dueño conteste.
+P: ¿Cuánto tiempo me lleva configurar un cliente nuevo?
+R:  Unas 2 horas la primera vez. Luego, como tienes una plantilla maestra, solo cambias textos y logos y
+tardas 30–45 minutos.
+P: ¿Puedo usar esto para cualquier tipo de negocio?
+Guía profesional para negocios locales Página 11
+
+===== PÁGINA undefined =====
+MANUAL DE AUTOMATIZACIÓN WHATSAPP Chiclana de la Frontera  ·  Diciembre 2026
+R:  Sí. Peluquerías, clínicas, talleres, academias, consultorías, fontanería… Cualquier negocio que agende
+citas o reciba consultas repetitivas.
+P: ¿Qué pasa si Meta sube los precios de WhatsApp?
+R:  Las primeras 1.000 conversaciones al mes son gratis. Para un negocio local pequeño, rara vez superarán
+eso. Si lo hacen, son céntimos por conversación. Tu margen de 35 € al mes es suficiente para absorber
+pequeñas subidas.
+P: ¿Necesito saber programar?
+R:  No. ManyChat es visual, de “arrastrar y soltar”. Si sabes usar PowerPoint, sabes usar ManyChat.
+Conclusión
+Este manual es tu hoja de ruta completa para empezar a vender automatizaciones de WhatsApp en Chiclana
+de la Frontera.
+Tus próximos pasos
+1.     Copia este documento en Word o Google Docs.
+2.     Expórtalo como PDF.
+3.     Abre ManyChat, Cal.com y Carrd hoy mismo.
+4.     Haz la prueba de fuego con tu propio número.
+5.     Graba un vídeo de 30 segundos mostrando cómo funciona.
+6.     Empieza a prospectar negocios en Chiclana.
+RECUERDA
+No vendes “un chatbot”. Vendes tranquilidad y captación de clientes.
+Por 59 € al mes, el dueño se olvida de contestar mensajes repetitivos y pierde menos clientes. ¡A
+trabajar!
+Guía profesional para negocios locales Página 12

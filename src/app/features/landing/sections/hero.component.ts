@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { ContentService } from '@core/services/content.service';
 import { MarketingService } from '@core/services/marketing.service';
 
@@ -6,6 +7,7 @@ import { MarketingService } from '@core/services/marketing.service';
 @Component({
   selector: 'app-hero',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [RouterLink],
   templateUrl: './hero.component.html',
   styleUrl: './hero.component.scss',
 })

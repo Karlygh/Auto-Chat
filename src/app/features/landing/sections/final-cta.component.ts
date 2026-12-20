@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { ContentService } from '@core/services/content.service';
 import { MarketingService } from '@core/services/marketing.service';
 
@@ -6,6 +7,7 @@ import { MarketingService } from '@core/services/marketing.service';
 @Component({
   selector: 'app-final-cta',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [RouterLink],
   templateUrl: './final-cta.component.html',
   styleUrl: './final-cta.component.scss',
 })

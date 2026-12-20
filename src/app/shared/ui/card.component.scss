@@ -19,19 +19,8 @@
   outline: 2px solid color-mix(in srgb, var(--c-accent) 25%, transparent);
 }
 .ui-card__icon {
-  display: inline-grid;
-  place-items: center;
-  min-width: 44px;
-  height: 44px;
-  padding-inline: 0.4rem;
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--c-accent) 10%, white);
-  border: 1px solid color-mix(in srgb, var(--c-accent) 22%, white);
-  color: var(--c-accent);
-  font-family: var(--f-display);
-  font-weight: 800;
-  font-size: 0.95rem;
-  letter-spacing: 0.02em;
+  font-size: 1.6rem;
+  line-height: 1;
 }
 .ui-card__title {
   font-family: var(--f-display);

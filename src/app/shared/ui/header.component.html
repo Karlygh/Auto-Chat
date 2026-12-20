@@ -1,13 +1,13 @@
 <header class="header">
   <div class="container header__inner">
-    <a class="logo" href="#inicio">
+    <a class="logo" routerLink="/" fragment="inicio">
       <span class="logo__mark" aria-hidden="true">AC</span>
       <span class="logo__text">{{ marketing.brand }}</span>
     </a>
     <nav class="nav" aria-label="Secciones principales">
-      <a href="#como-funciona">Cómo funciona</a>
-      <a href="#planes">Planes</a>
-      <a href="#faq">Preguntas</a>
+      <a routerLink="/" fragment="como-funciona">Cómo funciona</a>
+      <a routerLink="/" fragment="planes">Planes</a>
+      <a routerLink="/" fragment="faq">Preguntas</a>
     </nav>
     <a class="btn btn--whatsapp header__cta" [href]="waLink" rel="noopener"
        aria-label="Hablar por WhatsApp">

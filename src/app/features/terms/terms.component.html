@@ -1,0 +1,134 @@
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="logo" routerLink="/" aria-label="Volver al inicio">
+      <span class="logo__mark" aria-hidden="true">AC</span>
+      <span class="logo__text">{{ marketing.brand }}</span>
+    </a>
+    <a class="btn btn--primary btn--sm" routerLink="/">Volver al inicio</a>
+  </div>
+</header>
+
+<main class="section terms">
+  <div class="container terms__inner">
+    <p class="eyebrow">Información legal</p>
+    <h1 class="terms__title">Condiciones de uso de la aplicación</h1>
+    <p class="terms__updated">Última actualización: 20 de diciembre de {{ year }}</p>
+
+    <section class="terms__block">
+      <h2>1. Objeto y aceptación</h2>
+      <p>
+        Las presentes condiciones regulan el acceso y el uso de la aplicación
+        {{ marketing.brand }} (en adelante, «la aplicación»), un asistente virtual que
+        automatiza la atención del WhatsApp de tu negocio: responde preguntas frecuentes,
+        recoge datos de clientes y agenda citas sincronizadas con Google Calendar.
+      </p>
+      <p>
+        Al contratar o utilizar la aplicación aceptas íntegramente estas condiciones.
+        Si no estás de acuerdo con alguna de ellas, no utilices el servicio y contacta
+        con nosotros para resolver cualquier duda.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>2. Descripción del servicio</h2>
+      <p>La aplicación incluye, entre otras, las siguientes funcionalidades:</p>
+      <ul>
+        <li>Respuesta automática de mensajes de WhatsApp de tus clientes.</li>
+        <li>Recogida de datos y reserva de citas sincronizadas con Google Calendar.</li>
+        <li>Intervención del responsable: puedes pausar al asistente y escribir al cliente en cualquier momento.</li>
+        <li>Panel de configuración de respuestas, horarios y ejemplos de conversación.</li>
+      </ul>
+    </section>
+
+    <section class="terms__block">
+      <h2>3. Condiciones económicas</h2>
+      <p>
+        El servicio se compone de un pago inicial único de <strong>139&nbsp;€</strong>
+        (puesta en marcha y configuración) y una suscripción a elegir:
+        <strong>69&nbsp;€/mes</strong> sin permanencia (plan mensual) o
+        <strong>60&nbsp;€/mes</strong> facturado anualmente
+        (<strong>720&nbsp;€/año</strong>, plan anual). Los precios no incluyen IVA.
+        La contratación y el pago se gestionan a través de WhatsApp.
+      </p>
+      <p>
+        La suscripción mensual se renueva mensualmente hasta que solicites la baja.
+        Puedes cancelarla en cualquier momento; la baja surtirá efecto al final del
+        periodo mensual en curso, sin penalizaciones. El plan anual se abona por
+        adelantado por periodos de 12 meses.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>4. Uso correcto de la aplicación</h2>
+      <p>Te comprometes a utilizar la aplicación de forma lícita y, en particular, a no:</p>
+      <ul>
+        <li>Emplearla para enviar comunicaciones no solicitadas (spam) o contenido ilícito.</li>
+        <li>Vulnerar la normativa de protección de datos aplicable a los mensajes de tus clientes.</li>
+        <li>Intentar acceder, alterar o interferir en los sistemas, cuentas o datos de terceros.</li>
+        <li>Revender, sublicenciar o redistribuir el servicio sin autorización expresa.</li>
+      </ul>
+      <p>
+        El incumplimiento de estas obligaciones podrá dar lugar a la suspensión o
+        cancelación del servicio sin derecho a reembolso.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>5. Cuenta de WhatsApp y datos</h2>
+      <p>
+        La aplicación opera sobre tu cuenta de WhatsApp Business. Eres responsable del
+        cumplimiento de las condiciones de WhatsApp y de la normativa vigente en materia
+        de protección de datos respecto de los mensajes que tus clientes te envíen.
+        La aplicación se limita a automatizar respuestas en tu nombre.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>6. Limitación de responsabilidad</h2>
+      <p>
+        La aplicación se presta «tal cual» y nos esforzamos por mantenerla disponible y
+        actualizada, pero no garantizamos un funcionamiento ininterrumpido ni libre de
+        errores, ni nos hacemos responsables de caídas de servicios de terceros
+        (WhatsApp, Google Calendar) ajenos a nuestro control. El asistente es una ayuda
+        a la atención al cliente: la relación con tus clientes y las decisiones que
+        tomes sobre ella siguen siendo de tu exclusiva responsabilidad.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>7. Propiedad intelectual</h2>
+      <p>
+        Todos los derechos sobre la aplicación, su diseño, código y contenidos
+        (incluida la marca {{ marketing.brand }}) pertenecen a su titular. Estas
+        condiciones no ceden ningún derecho de propiedad intelectual más allá del
+        uso del servicio contratado.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>8. Modificación y vigencia</h2>
+      <p>
+        Podemos actualizar estas condiciones para reflejar cambios en el servicio o
+        exigencias legales. La versión vigente será siempre la publicada en esta
+        página, con su fecha de última actualización.
+      </p>
+    </section>
+
+    <section class="terms__block">
+      <h2>9. Contacto</h2>
+      <p>
+        Para cualquier duda sobre estas condiciones, escríbenos por WhatsApp:
+        <a class="terms__wa" [href]="waLink" rel="noopener">hablar con {{ marketing.brand }}</a>.
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© {{ year }} {{ marketing.brand }} — Tu WhatsApp atiende, agenda y vende por ti.</span>
+    <nav>
+      <a routerLink="/">Inicio</a>
+    </nav>
+  </div>
+</footer>

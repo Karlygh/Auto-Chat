@@ -1,0 +1,119 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, #fff 90%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--c-line);
+}
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+.logo__mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: linear-gradient(140deg, var(--c-accent), var(--c-petrol));
+  color: #fff;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+.logo__text {
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--c-ink);
+}
+
+.terms {
+  background: var(--c-bg);
+}
+.terms__inner {
+  max-width: 780px;
+}
+.terms__title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  max-width: 22ch;
+}
+.terms__updated {
+  color: var(--c-muted);
+  font-size: 0.88rem;
+  margin-bottom: 2.4rem;
+}
+.terms__block {
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-soft);
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.2rem;
+
+  h2 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+    color: var(--c-petrol);
+  }
+
+  p,
+  li {
+    color: var(--c-ink-soft);
+    font-size: 0.96rem;
+  }
+
+  ul {
+    margin: 0 0 1em;
+    padding-left: 1.2rem;
+  }
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+}
+.terms__wa {
+  color: var(--c-accent);
+  font-weight: 600;
+}
+
+.footer {
+  background: var(--c-ink);
+  color: color-mix(in srgb, var(--c-bg) 75%, transparent);
+  font-size: 0.85rem;
+}
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-block: 1.4rem;
+}
+.footer nav {
+  display: flex;
+  gap: 1.2rem;
+}
+.footer a {
+  color: inherit;
+}
+
+@media (max-width: 480px) {
+  .terms__block {
+    padding: 1.2rem 1.1rem;
+  }
+  .topbar .btn {
+    min-height: 48px;
+  }
+}

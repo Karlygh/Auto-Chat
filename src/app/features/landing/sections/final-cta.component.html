@@ -18,9 +18,10 @@
   <div class="container footer__inner">
     <span>© {{ year }} {{ marketing.brand }} — Tu WhatsApp atiende, agenda y vende por ti.</span>
     <nav>
-      <a href="#planes">Planes</a>
-      <a href="#faq">FAQ</a>
+      <a routerLink="/" fragment="planes">Planes</a>
+      <a routerLink="/" fragment="faq">FAQ</a>
       <a [href]="waLink">Contacto</a>
+      <a routerLink="/condiciones">Condiciones de uso</a>
     </nav>
   </div>
 </footer>

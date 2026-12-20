@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Price Decision — Background and Options</title>
+<style>
+  :root {
+    --ink: #10265c;
+    --body-c: #1f2937;
+    --muted: #5b6472;
+    --line: #d8dee9;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --accent: #2563eb;
+    --accent-soft: #e8effd;
+    --ok: #0f7b4f;
+    --ok-soft: #e5f5ec;
+    --warn: #9a5b00;
+    --warn-soft: #fdf1df;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: var(--body-c);
+    background: var(--bg);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+  header.page {
+    background: linear-gradient(155deg, #0b1b33 0%, #10265c 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 1.8rem 1.6rem;
+    margin-bottom: 1.6rem;
+  }
+  header.page h1 { margin: 0 0 .5rem; font-size: 1.6rem; line-height: 1.25; }
+  header.page p { margin: 0; color: #cdd9f2; }
+  h2 {
+    color: var(--ink);
+    font-size: 1.2rem;
+    margin: 2.2rem 0 .7rem;
+    padding-bottom: .35rem;
+    border-bottom: 2px solid var(--accent-soft);
+  }
+  h3 { color: var(--ink); font-size: 1.02rem; margin: 1.2rem 0 .4rem; }
+  p { margin: .5rem 0; }
+  ul, ol { margin: .5rem 0; padding-left: 1.3rem; }
+  li { margin: .3rem 0; }
+  code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: .88em;
+    background: #eef1f6;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    padding: .08em .35em;
+    word-break: break-all;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.1rem 1.2rem;
+    margin: .9rem 0;
+    box-shadow: 0 6px 18px -12px rgba(16, 38, 92, .35);
+  }
+  .card.rec { border-color: var(--accent); box-shadow: 0 10px 26px -14px rgba(37, 99, 235, .55); }
+  .tag {
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    padding: .18rem .6rem;
+    margin-right: .4rem;
+  }
+  .tag.verified { background: var(--ok-soft); color: var(--ok); }
+  .tag.estimate { background: var(--warn-soft); color: var(--warn); }
+  .tag.option { background: var(--accent-soft); color: var(--accent); }
+  .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .92rem; }
+  th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--ink); font-weight: 700; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { white-space: nowrap; font-weight: 600; }
+  .note {
+    background: var(--warn-soft);
+    border: 1px solid #ecd9b4;
+    border-radius: 12px;
+    padding: .8rem 1rem;
+    margin: .9rem 0;
+    color: #6b4a12;
+  }
+  .sources { font-size: .85rem; color: var(--muted); word-break: break-all; }
+  .sources li { margin: .25rem 0; }
+  footer { margin-top: 2.4rem; color: var(--muted); font-size: .85rem; }
+  @media (max-width: 600px) {
+    .wrap { padding: 1.2rem .8rem 3rem; }
+    header.page { padding: 1.3rem 1.1rem; }
+    header.page h1 { font-size: 1.3rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="page">
+  <h1>Subscription price decision: background and options</h1>
+  <p>This page explains the pending question. It does not answer the question. The decision stays with the owner.</p>
+</header>
+
+<h2>1. Background of the question</h2>
+<div class="card">
+  <p>The website currently shows two prices. The setup fee is 139 &euro; once. The subscription is 59 &euro; per month.</p>
+  <p><span class="tag verified">Verified in code</span> The prices live in two files:</p>
+  <ul>
+    <li><code>src/app/core/services/content.service.ts</code> — the <code>plans</code> array holds <code>price: '139 &euro;'</code> and <code>price: '59 &euro;'</code>.</li>
+    <li><code>src/app/features/terms/terms.component.html</code> — the legal text repeats 139 &euro; and 59 &euro;/mes.</li>
+  </ul>
+  <p>The pricing section template reads <code>content.plans</code>. It contains no hard-coded price.</p>
+  <p>The owner wants a net profit of 30 &euro; per client per month. This net amount must remain after he pays the tool subscription for that client.</p>
+  <p>The current 59 &euro; price does not reach that target. It leaves about 20 &euro; to 29 &euro; net, depending on the billing mode.</p>
+  <p>The PDF manual quotes 59 &euro;/month and 35 &euro; profit. The manual assumes ManyChat costs 20 &euro;/month. Current ManyChat prices are higher. Therefore the manual profit figure is obsolete.</p>
+  <p>The owner already chose ManyChat. He will start the 14-day Pro trial. The trial asks for a card at activation.</p>
+</div>
+
+<h2>2. Cost model per client</h2>
+<p>The table lists the monthly cost of the tools for one client. The base total excludes Carrd.</p>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Item</th><th>Monthly billing</th><th>Annual billing</th><th>Evidence status</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ManyChat Pro (cheapest plan with WhatsApp)</td>
+      <td class="num">$39/mo &asymp; 36 &euro;</td>
+      <td class="num">$29/mo &asymp; 27 &euro;</td>
+      <td><span class="tag verified">USD price verified</span><span class="tag estimate">EUR estimate</span></td>
+    </tr>
+    <tr>
+      <td>Meta WhatsApp conversations</td>
+      <td class="num">&asymp; 3 &euro;</td>
+      <td class="num">&asymp; 3 &euro;</td>
+      <td><span class="tag estimate">Manual estimate</span></td>
+    </tr>
+    <tr>
+      <td><strong>Base total per client</strong></td>
+      <td class="num">&asymp; 39 &euro;/mo</td>
+      <td class="num">&asymp; 30 &euro;/mo</td>
+      <td>Derived from the rows above</td>
+    </tr>
+    <tr>
+      <td>Carrd web (optional, deferred)</td>
+      <td class="num">&asymp; 1.5 &euro;</td>
+      <td class="num">&asymp; 1.5 &euro;</td>
+      <td><span class="tag estimate">Manual estimate</span></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<ul>
+  <li>The Essential plan (17 $/mo) excludes WhatsApp. Do not use it for this service.</li>
+  <li>The Pro plan includes 2,500 active contacts. Extra contacts add extra fees.</li>
+  <li>If you count Carrd, subtract about 1.5 &euro; from every margin in this page.</li>
+  <li>The euro values use an approximate rate of 0.93 &euro; per dollar. The rate is not verified.</li>
+</ul>
+
+<h2>3. The question and its three options</h2>
+<p>The question asks one thing: which monthly price replaces 59 &euro; on the website? Each option below states its meaning, its margins, its impact and its risks.</p>
+
+<div class="card rec">
+  <h3><span class="tag option">Option A</span> 69 &euro; per month</h3>
+  <p><strong>Meaning.</strong> The price equals the worst-case cost (39 &euro;) plus the 30 &euro; target.</p>
+  <p><strong>Margins.</strong> About 30 &euro; net with monthly billing. About 39 &euro; net with annual billing.</p>
+  <p><strong>Impact.</strong> The client price rises by 10 &euro; over the current 59 &euro;. The setup fee stays at 139 &euro;.</p>
+  <p><strong>Risks.</strong> Some local clients may resist the increase. Contact overage fees or future price rises erode the floor.</p>
+  <p><strong>Key property.</strong> This option holds the 30 &euro; floor in both billing modes.</p>
+</div>
+
+<div class="card">
+  <h3><span class="tag option">Option B</span> 60 &euro; per month</h3>
+  <p><strong>Meaning.</strong> The price equals the annual-billing cost (30 &euro;) plus the 30 &euro; target.</p>
+  <p><strong>Margins.</strong> About 30 &euro; net with annual billing. About 21 &euro; net with monthly billing.</p>
+  <p><strong>Impact.</strong> The client price rises by only 1 &euro;. This is the most competitive option.</p>
+  <p><strong>Risks.</strong> The floor holds only if you pay ManyChat annually for every client. Annual billing requires about $348 upfront per client account. Monthly billing breaks the floor.</p>
+  <p><strong>Key property.</strong> This option trades safety for a lower client price.</p>
+</div>
+
+<div class="card">
+  <h3><span class="tag option">Option C</span> 70 &euro; per month</h3>
+  <p><strong>Meaning.</strong> The price is a round number with a buffer above the worst-case cost plus target.</p>
+  <p><strong>Margins.</strong> About 31 &euro; net with monthly billing. About 40 &euro; net with annual billing.</p>
+  <p><strong>Impact.</strong> The client price rises by 11 &euro;. This is the highest client price of the three.</p>
+  <p><strong>Risks.</strong> The higher price may reduce sales conversions. It charges more than the target requires.</p>
+  <p><strong>Key property.</strong> This option buys a small buffer (about 1 &euro;) for a full extra euro of price.</p>
+</div>
+
+<h2>4. Side-by-side comparison</h2>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Option</th><th>Client price</th><th>Net, monthly billing</th><th>Net, annual billing</th><th>Holds 30 &euro; floor always?</th><th>Increase vs 59 &euro;</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A</td><td class="num">69 &euro;/mo</td><td class="num">&asymp; 30 &euro;</td><td class="num">&asymp; 39 &euro;</td><td>Yes</td><td class="num">+10 &euro;</td></tr>
+    <tr><td>B</td><td class="num">60 &euro;/mo</td><td class="num">&asymp; 21 &euro;</td><td class="num">&asymp; 30 &euro;</td><td>No, annual billing only</td><td class="num">+1 &euro;</td></tr>
+    <tr><td>C</td><td class="num">70 &euro;/mo</td><td class="num">&asymp; 31 &euro;</td><td class="num">&asymp; 40 &euro;</td><td>Yes</td><td class="num">+11 &euro;</td></tr>
+  </tbody>
+</table>
+</div>
+<p>All margins exclude Carrd. If you count Carrd, subtract about 1.5 &euro; from each margin.</p>
+
+<h2>5. Recommendation and reasons</h2>
+<div class="card rec">
+  <p><strong>Recommendation: Option A, 69 &euro; per month.</strong></p>
+  <ol>
+    <li>The owner stated the 30 &euro; target as a floor. Option A holds that floor in both billing modes.</li>
+    <li>Option A raises the client price by only 10 &euro;. Option C raises it by 11 &euro; for a 1 &euro; buffer.</li>
+    <li>Option B breaks the floor if any client account uses monthly billing. It also locks cash into annual prepayments.</li>
+    <li>If the owner pays ManyChat annually, Option A yields about 39 &euro; net. The extra margin then arrives without a higher client price.</li>
+  </ol>
+  <p>Choose Option B only if you accept annual prepayment for every client and want the lowest client price. Choose Option C only if you want a buffer against small cost rises.</p>
+  <p>This recommendation is guidance. The final choice belongs to the owner.</p>
+</div>
+
+<h2>6. What changes in the repository after a choice</h2>
+<ul>
+  <li>Edit the subscription price string in <code>src/app/core/services/content.service.ts</code> (plan <code>suscripcion</code>, currently <code>'59 &euro;'</code>).</li>
+  <li>Edit the legal copy in <code>src/app/features/terms/terms.component.html</code> (currently <code>59&nbsp;&euro;/mes</code>).</li>
+  <li>Keep the setup fee at 139 &euro;. The owner did not request a change to it.</li>
+  <li>The pricing template needs no edit. It renders <code>content.plans</code>.</li>
+  <li>No test asserts the price values. A grep for the prices finds only the two files above.</li>
+</ul>
+
+<h2>7. Unverified items</h2>
+<div class="note">
+  <ul>
+    <li>The euro/dollar rate (0.93) is an approximation. Check the live rate before you commit.</li>
+    <li>The Meta conversation cost (2&ndash;3 &euro;/mo) comes from the manual. The current Meta rate card was not checked.</li>
+    <li>The Carrd proration (19 &euro;/year) comes from the manual. Carrd site limits per plan were not checked.</li>
+    <li>The ManyChat Pro overage rate per extra contact was not checked.</li>
+    <li>The trial billing behaviour after day 14 was not independently verified. Cancel before renewal to avoid a charge.</li>
+    <li>The manual quotes a 150 &euro; setup fee. The site shows 139 &euro;. This discrepancy is outside this question.</li>
+  </ul>
+</div>
+
+<h2>8. Sources</h2>
+<ul class="sources">
+  <li>https://manychat.com/pricing</li>
+  <li>https://www.omago.ai/blog/manychat-pricing-2026</li>
+  <li>https://setsmart.io/blog/manychat-pricing</li>
+  <li>https://charla.com/blog/manychat-pricing/</li>
+  <li>https://kayako.com/tools/manychat-pricing/</li>
+  <li>https://chatbotscape.com/alternatives/manychat</li>
+  <li>https://ai-team.io/compare/manychat-alternatives.html</li>
+</ul>
+
+<footer>
+  <p>Prepared 2026-12-20 for the pending pricing question. Code facts were read from the repository on this date. Cost facts come from the web searches of this session and from the PDF manual.</p>
+</footer>
+
+</div>
+</body>
+</html>
