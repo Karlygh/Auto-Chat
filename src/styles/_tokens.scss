@@ -1,0 +1,81 @@
+/* ============================================================
+   NUDÉ · Design Tokens — Estética nude premium con impacto
+   ============================================================ */
+
+/* --- Paleta base (nude elegante) --- */
+$nude-50:  #FBF7F1; // fondo principal: crema / marfil
+$nude-100: #F4ECDF; // fondo secundario: nude cálido
+$nude-200: #E9DCC7; // arena suave
+$nude-300: #D9C6A8; // nude medio
+$nude-400: #C4A982; // nude profundo
+
+/* --- Acentos impactantes --- */
+$accent-terracotta: #B4552D; // terracota intenso (CTA)
+$accent-copper:     #B87A4B; // cobre
+$accent-gold:       #C9A227; // dorado sutil
+$accent-forest:     #2F4A3C; // verde oscuro (confianza)
+$accent-petrol:     #1F3A4D; // azul petróleo (apoyo)
+
+/* --- Neutros de texto --- */
+$ink-900: #1C1917; // negro suave / carbón
+$ink-700: #44403C; // marrón carbón medio
+$ink-500: #78716C; // texto secundario
+
+/* --- Tokens CSS (utilizables en cualquier componente) --- */
+:root {
+  --c-bg: #{$nude-50};
+  --c-bg-alt: #{$nude-100};
+  --c-sand: #{$nude-200};
+  --c-line: #{$nude-300};
+  --c-ink: #{$ink-900};
+  --c-ink-soft: #{$ink-700};
+  --c-muted: #{$ink-500};
+  --c-accent: #{$accent-terracotta};
+  --c-accent-dark: #{darken($accent-terracotta, 8%)};
+  --c-gold: #{$accent-gold};
+  --c-forest: #{$accent-forest};
+
+  /* Tipografía */
+  --f-display: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --f-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
+
+  /* Radios y sombras suaves */
+  --r-card: 20px;
+  --r-pill: 999px;
+  --shadow-soft: 0 18px 40px -22px rgba(28, 25, 23, 0.25);
+  --shadow-lift: 0 24px 48px -20px rgba(28, 25, 23, 0.32);
+
+  /* Ritmo vertical */
+  --section-pad: clamp(4rem, 8vw, 7rem);
+}
+
+/* --- Mixins reutilizables --- */
+@mixin card {
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow-soft);
+}
+
+@mixin container {
+  width: min(1160px, 92vw);
+  margin-inline: auto;
+}
+
+@mixin reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
